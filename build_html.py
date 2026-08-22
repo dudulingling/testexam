@@ -10,9 +10,9 @@ html_template = '''<!DOCTYPE html>
 <html lang="vi" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Ôn Thi Trắc Nghiệm Tin Học ĐHKS - 79 Câu Hỏi Chuẩn</title>
-  <meta name="description" content="Trang web ôn thi trắc nghiệm Tin học cơ bản ĐHKS với 79 câu hỏi phân loại theo 6 Module chuẩn, hiệu ứng phản hồi đúng sai sinh động, bấm giờ thi thử, bản đồ câu hỏi và thống kê chi tiết." />
+  <meta name="description" content="Trang web ôn thi trắc nghiệm Tin học cơ bản ĐHKS với 79 câu hỏi phân loại theo 6 Module chuẩn, tương thích hoàn hảo cho cả máy tính và điện thoại di động." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
@@ -29,11 +29,11 @@ html_template = '''<!DOCTYPE html>
       /* Dark Theme (Default) */
       --bg-body: #0a0e1a;
       --bg-body-gradient: radial-gradient(circle at 15% 15%, #18223c 0%, #0a0e1a 50%, #06080e 100%);
-      --bg-surface: rgba(18, 26, 46, 0.75);
-      --bg-surface-elevated: rgba(28, 38, 66, 0.85);
-      --bg-surface-glass: rgba(255, 255, 255, 0.04);
-      --bg-surface-glass-hover: rgba(255, 255, 255, 0.08);
-      --border-subtle: rgba(255, 255, 255, 0.08);
+      --bg-surface: rgba(18, 26, 46, 0.85);
+      --bg-surface-elevated: rgba(28, 38, 66, 0.95);
+      --bg-surface-glass: rgba(255, 255, 255, 0.05);
+      --bg-surface-glass-hover: rgba(255, 255, 255, 0.09);
+      --border-subtle: rgba(255, 255, 255, 0.1);
       --border-focus: rgba(99, 102, 241, 0.6);
       
       --text-primary: #f1f5f9;
@@ -58,7 +58,7 @@ html_template = '''<!DOCTYPE html>
       --color-wrong-border: #f43f5e;
 
       --color-bookmark: #f59e0b;
-      --color-bookmark-bg: rgba(245, 158, 11, 0.15);
+      --color-bookmark-bg: rgba(245, 158, 11, 0.18);
 
       --radius-sm: 8px;
       --radius-md: 14px;
@@ -67,17 +67,17 @@ html_template = '''<!DOCTYPE html>
 
       --shadow-card: 0 10px 30px -5px rgba(0, 0, 0, 0.4), 0 0 0 1px var(--border-subtle);
       --shadow-glow: 0 0 25px var(--accent-primary-glow);
-      --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-smooth: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
     [data-theme="light"] {
       --bg-body: #f8fafc;
       --bg-body-gradient: radial-gradient(circle at 15% 15%, #eef2ff 0%, #f8fafc 60%, #f1f5f9 100%);
-      --bg-surface: rgba(255, 255, 255, 0.85);
-      --bg-surface-elevated: rgba(255, 255, 255, 0.95);
-      --bg-surface-glass: rgba(0, 0, 0, 0.03);
-      --bg-surface-glass-hover: rgba(0, 0, 0, 0.06);
-      --border-subtle: rgba(0, 0, 0, 0.08);
+      --bg-surface: rgba(255, 255, 255, 0.92);
+      --bg-surface-elevated: rgba(255, 255, 255, 0.98);
+      --bg-surface-glass: rgba(0, 0, 0, 0.04);
+      --bg-surface-glass-hover: rgba(0, 0, 0, 0.07);
+      --border-subtle: rgba(0, 0, 0, 0.1);
       --border-focus: rgba(99, 102, 241, 0.7);
 
       --text-primary: #0f172a;
@@ -92,12 +92,12 @@ html_template = '''<!DOCTYPE html>
 
       --color-correct: #059669;
       --color-correct-glow: rgba(5, 150, 105, 0.25);
-      --color-correct-bg: rgba(5, 150, 105, 0.1);
+      --color-correct-bg: rgba(5, 150, 105, 0.12);
       --color-correct-border: #059669;
 
       --color-wrong: #e11d48;
       --color-wrong-glow: rgba(225, 29, 72, 0.25);
-      --color-wrong-bg: rgba(225, 29, 72, 0.1);
+      --color-wrong-bg: rgba(225, 29, 72, 0.12);
       --color-wrong-border: #e11d48;
 
       --shadow-card: 0 10px 30px -5px rgba(0, 0, 0, 0.08), 0 0 0 1px var(--border-subtle);
@@ -110,6 +110,8 @@ html_template = '''<!DOCTYPE html>
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
     }
 
     body {
@@ -123,29 +125,14 @@ html_template = '''<!DOCTYPE html>
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
       transition: background 0.3s ease, color 0.3s ease;
-    }
-
-    /* Scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-      height: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: rgba(0, 0, 0, 0.1);
-    }
-    ::-webkit-scrollbar-thumb {
-      background: rgba(148, 163, 184, 0.3);
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: rgba(148, 163, 184, 0.5);
+      padding-bottom: max(20px, env(safe-area-inset-bottom));
     }
 
     /* Ambient background glowing circles */
     .ambient-glow {
       position: fixed;
-      width: 500px;
-      height: 500px;
+      width: 450px;
+      height: 450px;
       border-radius: 50%;
       pointer-events: none;
       filter: blur(120px);
@@ -153,16 +140,8 @@ html_template = '''<!DOCTYPE html>
       opacity: 0.25;
       transition: opacity 0.5s;
     }
-    .glow-1 {
-      top: -150px;
-      left: -150px;
-      background: var(--accent-primary);
-    }
-    .glow-2 {
-      bottom: -150px;
-      right: -150px;
-      background: var(--accent-cyan);
-    }
+    .glow-1 { top: -150px; left: -150px; background: var(--accent-primary); }
+    .glow-2 { bottom: -150px; right: -150px; background: var(--accent-cyan); }
 
     /* Layout Container */
     .app-container {
@@ -170,10 +149,10 @@ html_template = '''<!DOCTYPE html>
       z-index: 1;
       max-width: 1360px;
       margin: 0 auto;
-      padding: 16px 20px 60px;
+      padding: 12px 16px 80px;
       display: flex;
       flex-direction: column;
-      gap: 20px;
+      gap: 16px;
     }
 
     /* =========================================================
@@ -185,70 +164,81 @@ html_template = '''<!DOCTYPE html>
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
-      padding: 16px 24px;
+      padding: 12px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 12px;
       box-shadow: var(--shadow-card);
       position: sticky;
-      top: 12px;
+      top: 8px;
       z-index: 100;
     }
 
     .brand-section {
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 10px;
+      min-width: 0;
     }
     .brand-logo {
-      width: 44px;
-      height: 44px;
+      width: 38px;
+      height: 38px;
       border-radius: var(--radius-md);
       background: linear-gradient(135deg, var(--accent-primary), var(--accent-cyan));
       display: flex;
       align-items: center;
       justify-content: center;
       color: white;
-      box-shadow: 0 4px 15px var(--accent-primary-glow);
+      box-shadow: 0 4px 12px var(--accent-primary-glow);
       flex-shrink: 0;
     }
     .brand-logo svg {
-      width: 24px;
-      height: 24px;
+      width: 20px;
+      height: 20px;
+    }
+    .brand-text {
+      min-width: 0;
     }
     .brand-text h1 {
       font-family: var(--font-display);
-      font-size: 1.25rem;
+      font-size: 1.1rem;
       font-weight: 700;
       letter-spacing: -0.02em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
       background: linear-gradient(90deg, var(--text-primary), var(--accent-cyan));
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
     .brand-text p {
-      font-size: 0.8rem;
+      font-size: 0.72rem;
       color: var(--text-secondary);
       font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      flex-shrink: 0;
     }
 
     /* Streak Flame Indicator */
     .streak-badge {
       display: flex;
       align-items: center;
-      gap: 6px;
-      padding: 6px 12px;
+      gap: 4px;
+      padding: 5px 10px;
       background: rgba(245, 158, 11, 0.15);
       border: 1px solid rgba(245, 158, 11, 0.3);
       border-radius: var(--radius-full);
       font-family: var(--font-display);
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       font-weight: 700;
       color: #f59e0b;
       transition: var(--transition-smooth);
@@ -258,20 +248,20 @@ html_template = '''<!DOCTYPE html>
     }
     @keyframes pulseFire {
       0% { transform: scale(1); box-shadow: 0 0 0 rgba(245, 158, 11, 0); }
-      100% { transform: scale(1.05); box-shadow: 0 0 15px rgba(245, 158, 11, 0.5); }
+      100% { transform: scale(1.06); box-shadow: 0 0 12px rgba(245, 158, 11, 0.5); }
     }
 
     /* Timer in Header */
     .timer-display {
       display: none;
       align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
+      gap: 6px;
+      padding: 5px 12px;
       background: var(--bg-surface-elevated);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-full);
       font-family: var(--font-mono);
-      font-size: 0.95rem;
+      font-size: 0.85rem;
       font-weight: 700;
       color: var(--accent-cyan);
     }
@@ -290,8 +280,8 @@ html_template = '''<!DOCTYPE html>
 
     /* Icon Buttons */
     .icon-btn {
-      width: 38px;
-      height: 38px;
+      width: 36px;
+      height: 36px;
       border-radius: var(--radius-md);
       border: 1px solid var(--border-subtle);
       background: var(--bg-surface-glass);
@@ -301,16 +291,16 @@ html_template = '''<!DOCTYPE html>
       justify-content: center;
       cursor: pointer;
       transition: var(--transition-smooth);
+      flex-shrink: 0;
     }
-    .icon-btn:hover {
+    .icon-btn:hover, .icon-btn:active {
       background: var(--bg-surface-glass-hover);
       color: var(--text-primary);
       border-color: var(--border-focus);
-      transform: translateY(-1px);
     }
     .icon-btn svg {
-      width: 18px;
-      height: 18px;
+      width: 17px;
+      height: 17px;
     }
 
     /* =========================================================
@@ -322,10 +312,10 @@ html_template = '''<!DOCTYPE html>
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
-      padding: 16px 20px;
+      padding: 14px 16px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
       box-shadow: var(--shadow-card);
     }
 
@@ -334,80 +324,75 @@ html_template = '''<!DOCTYPE html>
       align-items: center;
       justify-content: space-between;
       flex-wrap: wrap;
-      gap: 12px;
+      gap: 10px;
     }
 
     /* Mode Switcher Tabs */
     .mode-tabs {
       display: flex;
       background: var(--bg-surface-glass);
-      padding: 4px;
+      padding: 3px;
       border-radius: var(--radius-full);
       border: 1px solid var(--border-subtle);
-      gap: 4px;
+      gap: 3px;
+      width: auto;
     }
     .mode-tab {
-      padding: 8px 18px;
+      padding: 7px 14px;
       border-radius: var(--radius-full);
       border: none;
       background: transparent;
       color: var(--text-secondary);
       font-family: var(--font-main);
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       transition: var(--transition-smooth);
-    }
-    .mode-tab:hover {
-      color: var(--text-primary);
+      white-space: nowrap;
     }
     .mode-tab.active {
       background: var(--accent-primary);
       color: white;
-      box-shadow: 0 4px 12px var(--accent-primary-glow);
+      box-shadow: 0 4px 10px var(--accent-primary-glow);
     }
     .mode-tab svg {
-      width: 16px;
-      height: 16px;
+      width: 15px;
+      height: 15px;
     }
 
     .quick-tools {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
     }
 
     .tool-btn {
-      padding: 8px 14px;
+      padding: 7px 12px;
       border-radius: var(--radius-md);
       border: 1px solid var(--border-subtle);
       background: var(--bg-surface-glass);
       color: var(--text-secondary);
-      font-size: 0.85rem;
+      font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       transition: var(--transition-smooth);
+      white-space: nowrap;
     }
-    .tool-btn:hover {
+    .tool-btn:hover, .tool-btn:active {
       background: var(--bg-surface-glass-hover);
       color: var(--text-primary);
       border-color: var(--border-focus);
     }
-    .tool-btn.active {
-      background: var(--accent-primary);
-      color: white;
-      border-color: var(--accent-primary);
-    }
     .tool-btn svg {
-      width: 15px;
-      height: 15px;
+      width: 14px;
+      height: 14px;
     }
 
     /* Module Filter Chips Carousel */
@@ -416,51 +401,51 @@ html_template = '''<!DOCTYPE html>
       align-items: center;
       gap: 8px;
       overflow-x: auto;
-      padding-bottom: 4px;
+      padding: 2px 0 6px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .module-scroll-wrapper::-webkit-scrollbar {
+      display: none;
     }
     .module-chip {
       flex-shrink: 0;
-      padding: 7px 14px;
+      padding: 6px 12px;
       border-radius: var(--radius-full);
       border: 1px solid var(--border-subtle);
       background: var(--bg-surface-glass);
       color: var(--text-secondary);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
       cursor: pointer;
       transition: var(--transition-smooth);
       white-space: nowrap;
     }
-    .module-chip:hover {
-      background: var(--bg-surface-glass-hover);
-      color: var(--text-primary);
-    }
     .module-chip.active {
-      background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), rgba(6, 182, 212, 0.2));
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.25), rgba(6, 182, 212, 0.25));
       border-color: var(--accent-cyan);
       color: var(--text-primary);
       font-weight: 700;
     }
     .module-chip .badge {
       display: inline-block;
-      margin-left: 6px;
-      padding: 1px 6px;
-      border-radius: 10px;
+      margin-left: 4px;
+      padding: 1px 5px;
+      border-radius: 8px;
       background: rgba(255, 255, 255, 0.1);
-      font-size: 0.72rem;
+      font-size: 0.7rem;
     }
 
     /* Progress and Stats Bar */
     .stats-progress-bar {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      align-items: center;
-      gap: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
       padding-top: 6px;
       border-top: 1px solid var(--border-subtle);
     }
     .progress-track {
-      height: 8px;
+      height: 6px;
       background: rgba(255, 255, 255, 0.08);
       border-radius: var(--radius-full);
       overflow: hidden;
@@ -471,20 +456,21 @@ html_template = '''<!DOCTYPE html>
       width: 0%;
       background: linear-gradient(90deg, var(--accent-primary), var(--accent-cyan), var(--color-correct));
       border-radius: var(--radius-full);
-      transition: width 0.4s ease;
+      transition: width 0.35s ease;
     }
     .stats-pills {
       display: flex;
       align-items: center;
-      gap: 12px;
-      font-size: 0.82rem;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
       font-weight: 600;
-      white-space: nowrap;
+      flex-wrap: wrap;
     }
     .stat-pill {
       display: flex;
       align-items: center;
-      gap: 4px;
+      gap: 3px;
     }
     .stat-pill.correct { color: var(--color-correct); }
     .stat-pill.wrong { color: var(--color-wrong); }
@@ -495,15 +481,9 @@ html_template = '''<!DOCTYPE html>
        ========================================================= */
     .main-layout {
       display: grid;
-      grid-template-columns: 1fr 340px;
-      gap: 20px;
+      grid-template-columns: 1fr 320px;
+      gap: 16px;
       align-items: start;
-    }
-
-    @media (max-width: 1024px) {
-      .main-layout {
-        grid-template-columns: 1fr;
-      }
     }
 
     /* =========================================================
@@ -515,44 +495,45 @@ html_template = '''<!DOCTYPE html>
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
-      padding: 28px;
+      padding: 22px;
       box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
-      gap: 22px;
+      gap: 18px;
       position: relative;
-      transition: var(--transition-smooth);
+      transition: transform 0.2s ease, opacity 0.2s ease;
     }
 
     .card-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
     .q-meta {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      flex-wrap: wrap;
     }
     .q-number-badge {
       font-family: var(--font-display);
-      font-size: 1.1rem;
+      font-size: 0.95rem;
       font-weight: 800;
-      padding: 4px 12px;
+      padding: 3px 10px;
       background: linear-gradient(135deg, var(--accent-primary), var(--accent-cyan));
       color: white;
       border-radius: var(--radius-md);
-      box-shadow: 0 4px 12px var(--accent-primary-glow);
+      box-shadow: 0 3px 10px var(--accent-primary-glow);
     }
     .q-module-tag {
-      font-size: 0.8rem;
+      font-size: 0.75rem;
       font-weight: 600;
       color: var(--accent-cyan);
       background: rgba(6, 182, 212, 0.12);
-      padding: 4px 10px;
+      padding: 3px 8px;
       border-radius: var(--radius-full);
       border: 1px solid rgba(6, 182, 212, 0.25);
     }
@@ -560,14 +541,14 @@ html_template = '''<!DOCTYPE html>
     .card-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
     }
     .btn-bookmark {
       background: transparent;
       border: 1px solid var(--border-subtle);
       color: var(--text-secondary);
-      width: 36px;
-      height: 36px;
+      width: 34px;
+      height: 34px;
       border-radius: var(--radius-md);
       cursor: pointer;
       display: inline-flex;
@@ -575,25 +556,20 @@ html_template = '''<!DOCTYPE html>
       justify-content: center;
       transition: var(--transition-smooth);
     }
-    .btn-bookmark:hover {
-      background: var(--color-bookmark-bg);
-      color: var(--color-bookmark);
-      border-color: var(--color-bookmark);
-    }
     .btn-bookmark.bookmarked {
       background: var(--color-bookmark-bg);
       color: var(--color-bookmark);
       border-color: var(--color-bookmark);
     }
     .btn-bookmark svg {
-      width: 18px;
-      height: 18px;
+      width: 17px;
+      height: 17px;
     }
 
     /* Question Title */
     .q-title {
       font-family: var(--font-display);
-      font-size: 1.25rem;
+      font-size: 1.15rem;
       font-weight: 700;
       line-height: 1.5;
       color: var(--text-primary);
@@ -604,39 +580,42 @@ html_template = '''<!DOCTYPE html>
     .options-grid {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
     }
 
     .option-btn {
       position: relative;
       display: flex;
       align-items: flex-start;
-      gap: 14px;
-      padding: 16px 18px;
+      gap: 12px;
+      padding: 13px 15px;
       border-radius: var(--radius-md);
       border: 1.5px solid var(--border-subtle);
       background: var(--bg-surface-glass);
       color: var(--text-primary);
       text-align: left;
       font-family: var(--font-main);
-      font-size: 1rem;
+      font-size: 0.95rem;
       cursor: pointer;
       transition: var(--transition-smooth);
       outline: none;
       user-select: none;
-      overflow: hidden;
+      min-height: 48px;
+    }
+
+    .option-btn:active:not(.disabled) {
+      transform: scale(0.985);
     }
 
     .option-btn:hover:not(.disabled) {
       background: var(--bg-surface-glass-hover);
       border-color: var(--border-focus);
-      transform: translateX(4px);
     }
 
     .opt-key {
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid var(--border-subtle);
       display: flex;
@@ -644,34 +623,34 @@ html_template = '''<!DOCTYPE html>
       justify-content: center;
       font-family: var(--font-display);
       font-weight: 700;
-      font-size: 0.95rem;
+      font-size: 0.88rem;
       color: var(--text-secondary);
       flex-shrink: 0;
       transition: var(--transition-smooth);
+      margin-top: 1px;
     }
     .opt-text {
       flex: 1;
-      padding-top: 4px;
-      line-height: 1.5;
+      line-height: 1.45;
       font-weight: 500;
     }
     .opt-status-icon {
-      width: 24px;
-      height: 24px;
+      width: 22px;
+      height: 22px;
       flex-shrink: 0;
       display: none;
       align-items: center;
       justify-content: center;
-      margin-top: 4px;
+      margin-top: 2px;
     }
     .opt-status-icon svg {
-      width: 20px;
-      height: 20px;
+      width: 18px;
+      height: 18px;
     }
 
     /* Selected state in Exam Mode */
     .option-btn.selected {
-      background: rgba(99, 102, 241, 0.15);
+      background: rgba(99, 102, 241, 0.18);
       border-color: var(--accent-primary);
     }
     .option-btn.selected .opt-key {
@@ -684,7 +663,7 @@ html_template = '''<!DOCTYPE html>
     .option-btn.is-correct {
       background: var(--color-correct-bg) !important;
       border-color: var(--color-correct-border) !important;
-      box-shadow: 0 0 20px var(--color-correct-glow);
+      box-shadow: 0 0 16px var(--color-correct-glow);
       animation: popSuccess 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     }
     .option-btn.is-correct .opt-key {
@@ -701,7 +680,7 @@ html_template = '''<!DOCTYPE html>
     .option-btn.is-wrong {
       background: var(--color-wrong-bg) !important;
       border-color: var(--color-wrong-border) !important;
-      box-shadow: 0 0 20px var(--color-wrong-glow);
+      box-shadow: 0 0 16px var(--color-wrong-glow);
       animation: shakeError 0.45s ease-in-out;
     }
     .option-btn.is-wrong .opt-key {
@@ -717,7 +696,7 @@ html_template = '''<!DOCTYPE html>
     /* Highlight correct answer when user picked wrong */
     .option-btn.should-be-correct {
       border: 2px dashed var(--color-correct) !important;
-      background: rgba(16, 185, 129, 0.08) !important;
+      background: rgba(16, 185, 129, 0.1) !important;
     }
     .option-btn.should-be-correct .opt-key {
       background: var(--color-correct);
@@ -725,28 +704,27 @@ html_template = '''<!DOCTYPE html>
     }
 
     @keyframes popSuccess {
-      0% { transform: scale(0.97); }
+      0% { transform: scale(0.96); }
       50% { transform: scale(1.02); }
       100% { transform: scale(1); }
     }
 
     @keyframes shakeError {
       0%, 100% { transform: translateX(0); }
-      20%, 60% { transform: translateX(-8px); }
-      40%, 80% { transform: translateX(8px); }
+      20%, 60% { transform: translateX(-6px); }
+      40%, 80% { transform: translateX(6px); }
     }
 
     /* Instant Feedback Box */
     .feedback-banner {
       display: none;
-      padding: 14px 18px;
+      padding: 12px 14px;
       border-radius: var(--radius-md);
-      font-size: 0.95rem;
+      font-size: 0.88rem;
       font-weight: 600;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      animation: slideInUp 0.3s ease;
+      flex-direction: column;
+      gap: 6px;
+      animation: slideInUp 0.25s ease;
     }
     .feedback-banner.correct {
       display: flex;
@@ -761,12 +739,12 @@ html_template = '''<!DOCTYPE html>
       color: var(--color-wrong);
     }
     .feedback-banner svg {
-      width: 22px;
-      height: 22px;
+      width: 20px;
+      height: 20px;
       flex-shrink: 0;
     }
     @keyframes slideInUp {
-      from { opacity: 0; transform: translateY(10px); }
+      from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
@@ -775,31 +753,32 @@ html_template = '''<!DOCTYPE html>
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-top: 14px;
+      padding-top: 12px;
       border-top: 1px solid var(--border-subtle);
-      gap: 12px;
-      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .btn-nav {
-      padding: 10px 20px;
+      padding: 10px 18px;
       border-radius: var(--radius-md);
       border: 1px solid var(--border-subtle);
       background: var(--bg-surface-elevated);
       color: var(--text-primary);
       font-family: var(--font-main);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      justify-content: center;
+      gap: 6px;
       transition: var(--transition-smooth);
+      flex: 1;
+      min-height: 44px;
     }
-    .btn-nav:hover:not(:disabled) {
+    .btn-nav:hover:not(:disabled), .btn-nav:active:not(:disabled) {
       background: var(--bg-surface-glass-hover);
       border-color: var(--border-focus);
-      transform: translateY(-1px);
     }
     .btn-nav:disabled {
       opacity: 0.4;
@@ -809,18 +788,20 @@ html_template = '''<!DOCTYPE html>
       background: var(--accent-primary);
       color: white;
       border-color: var(--accent-primary);
-      box-shadow: 0 4px 14px var(--accent-primary-glow);
-    }
-    .btn-nav.primary:hover {
-      background: var(--accent-primary-hover);
+      box-shadow: 0 4px 12px var(--accent-primary-glow);
     }
     .btn-nav svg {
-      width: 18px;
-      height: 18px;
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Mobile Quick Open Grid Button */
+    .btn-open-grid-mobile {
+      display: none;
     }
 
     /* =========================================================
-       QUESTION GRID SIDEBAR
+       QUESTION GRID SIDEBAR & MOBILE DRAWER
        ========================================================= */
     .sidebar-card {
       background: var(--bg-surface);
@@ -828,14 +809,14 @@ html_template = '''<!DOCTYPE html>
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
-      padding: 20px;
+      padding: 18px;
       box-shadow: var(--shadow-card);
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 14px;
       position: sticky;
-      top: 96px;
-      max-height: calc(100vh - 120px);
+      top: 86px;
+      max-height: calc(100vh - 110px);
       overflow-y: auto;
     }
 
@@ -844,16 +825,18 @@ html_template = '''<!DOCTYPE html>
       align-items: center;
       justify-content: space-between;
       border-bottom: 1px solid var(--border-subtle);
-      padding-bottom: 12px;
+      padding-bottom: 10px;
+      gap: 8px;
     }
     .sidebar-title {
       font-family: var(--font-display);
-      font-size: 1.05rem;
+      font-size: 1rem;
       font-weight: 700;
       color: var(--text-primary);
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
+      white-space: nowrap;
     }
 
     .grid-filter-select {
@@ -862,7 +845,7 @@ html_template = '''<!DOCTYPE html>
       border-radius: var(--radius-sm);
       color: var(--text-primary);
       padding: 4px 8px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-family: var(--font-main);
       outline: none;
       cursor: pointer;
@@ -871,8 +854,8 @@ html_template = '''<!DOCTYPE html>
     /* Question Matrix Grid */
     .q-matrix-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(36px, 1fr));
-      gap: 6px;
+      grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
+      gap: 5px;
     }
 
     .q-grid-btn {
@@ -883,7 +866,7 @@ html_template = '''<!DOCTYPE html>
       background: var(--bg-surface-glass);
       color: var(--text-secondary);
       font-family: var(--font-display);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       cursor: pointer;
       display: flex;
@@ -891,13 +874,12 @@ html_template = '''<!DOCTYPE html>
       justify-content: center;
       transition: var(--transition-smooth);
       position: relative;
+      min-height: 34px;
     }
-    .q-grid-btn:hover {
+    .q-grid-btn:hover, .q-grid-btn:active {
       background: var(--bg-surface-glass-hover);
       color: var(--text-primary);
       border-color: var(--border-focus);
-      transform: scale(1.1);
-      z-index: 2;
     }
 
     .q-grid-btn.current {
@@ -935,45 +917,42 @@ html_template = '''<!DOCTYPE html>
     .legend-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      padding-top: 10px;
+      gap: 8px 12px;
+      padding-top: 8px;
       border-top: 1px solid var(--border-subtle);
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: var(--text-secondary);
     }
     .legend-item {
       display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
     }
     .legend-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 3px;
+      width: 8px;
+      height: 8px;
+      border-radius: 2px;
     }
 
     /* Submit Button */
     .btn-submit-exam {
       width: 100%;
-      padding: 12px;
+      padding: 11px;
       border-radius: var(--radius-md);
       border: none;
       background: linear-gradient(135deg, var(--accent-primary), var(--accent-cyan));
       color: white;
       font-family: var(--font-display);
-      font-size: 1rem;
+      font-size: 0.95rem;
       font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 4px 15px var(--accent-primary-glow);
+      box-shadow: 0 4px 12px var(--accent-primary-glow);
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       transition: var(--transition-smooth);
-    }
-    .btn-submit-exam:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 20px var(--accent-primary-glow);
+      min-height: 44px;
     }
 
     /* =========================================================
@@ -982,14 +961,14 @@ html_template = '''<!DOCTYPE html>
     .list-view-container {
       display: none;
       flex-direction: column;
-      gap: 20px;
+      gap: 16px;
     }
     .list-view-container.active {
       display: flex;
     }
 
     /* =========================================================
-       MODALS & DIALOGS (RESULTS, SHORTCUTS, SETTINGS)
+       MODALS & DIALOGS
        ========================================================= */
     .modal-backdrop {
       position: fixed;
@@ -997,14 +976,14 @@ html_template = '''<!DOCTYPE html>
       left: 0;
       width: 100%;
       height: 100%;
-      background: rgba(0, 0, 0, 0.75);
+      background: rgba(0, 0, 0, 0.8);
       backdrop-filter: blur(10px);
       z-index: 1000;
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 20px;
-      animation: fadeIn 0.25s ease;
+      padding: 16px;
+      animation: fadeIn 0.2s ease;
     }
     .modal-backdrop.open {
       display: flex;
@@ -1018,24 +997,24 @@ html_template = '''<!DOCTYPE html>
       background: var(--bg-surface-elevated);
       border: 1px solid var(--border-subtle);
       border-radius: var(--radius-lg);
-      max-width: 620px;
+      max-width: 580px;
       width: 100%;
-      padding: 30px;
+      padding: 24px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
       position: relative;
-      max-height: 90vh;
+      max-height: 88vh;
       overflow-y: auto;
-      animation: scaleUp 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      animation: scaleUp 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     }
     @keyframes scaleUp {
-      from { transform: scale(0.9); opacity: 0; }
+      from { transform: scale(0.92); opacity: 0; }
       to { transform: scale(1); opacity: 1; }
     }
 
     .modal-close-btn {
       position: absolute;
-      top: 20px;
-      right: 20px;
+      top: 16px;
+      right: 16px;
       width: 32px;
       height: 32px;
       border-radius: 50%;
@@ -1059,13 +1038,13 @@ html_template = '''<!DOCTYPE html>
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 12px;
-      margin-bottom: 24px;
+      gap: 10px;
+      margin-bottom: 20px;
     }
     .score-circle-wrapper {
       position: relative;
-      width: 140px;
-      height: 140px;
+      width: 130px;
+      height: 130px;
     }
     .score-circle-svg {
       width: 100%;
@@ -1092,27 +1071,27 @@ html_template = '''<!DOCTYPE html>
       left: 50%;
       transform: translate(-50%, -50%);
       font-family: var(--font-display);
-      font-size: 1.8rem;
+      font-size: 1.6rem;
       font-weight: 800;
       color: var(--text-primary);
     }
     .score-rating {
       font-family: var(--font-display);
-      font-size: 1.4rem;
+      font-size: 1.3rem;
       font-weight: 700;
     }
 
     .module-breakdown-list {
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      margin: 20px 0;
+      gap: 8px;
+      margin: 16px 0;
     }
     .mod-stat-item {
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      font-size: 0.85rem;
+      gap: 3px;
+      font-size: 0.8rem;
     }
     .mod-stat-header {
       display: flex;
@@ -1135,8 +1114,9 @@ html_template = '''<!DOCTYPE html>
 
     .modal-actions {
       display: flex;
-      gap: 12px;
-      margin-top: 24px;
+      gap: 10px;
+      margin-top: 20px;
+      flex-wrap: wrap;
     }
 
     /* Confetti Canvas */
@@ -1154,28 +1134,197 @@ html_template = '''<!DOCTYPE html>
     .shortcut-table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 14px;
-      font-size: 0.9rem;
+      margin-top: 12px;
+      font-size: 0.85rem;
     }
     .shortcut-table td {
-      padding: 10px 8px;
+      padding: 8px 6px;
       border-bottom: 1px solid var(--border-subtle);
     }
     .kbd {
-      padding: 3px 8px;
+      padding: 2px 6px;
       background: var(--bg-surface-glass);
       border: 1px solid var(--border-subtle);
-      border-radius: 6px;
+      border-radius: 5px;
       font-family: var(--font-mono);
-      font-size: 0.8rem;
+      font-size: 0.75rem;
       font-weight: 700;
       color: var(--accent-cyan);
+    }
+
+    /* =========================================================
+       RESPONSIVE DESIGN FOR SMARTPHONES & TABLETS
+       ========================================================= */
+    @media (max-width: 768px) {
+      .app-container {
+        padding: 8px 10px 90px;
+        gap: 12px;
+      }
+
+      .header {
+        padding: 10px 14px;
+        border-radius: var(--radius-md);
+        top: 6px;
+      }
+      .brand-logo {
+        width: 32px;
+        height: 32px;
+      }
+      .brand-text h1 {
+        font-size: 0.95rem;
+      }
+      .brand-text p {
+        display: none;
+      }
+      .icon-btn {
+        width: 32px;
+        height: 32px;
+      }
+      #btn-shortcuts {
+        display: none; /* Shortcuts modal button hidden on phones */
+      }
+
+      .control-panel {
+        padding: 12px 14px;
+        border-radius: var(--radius-md);
+        gap: 10px;
+      }
+      .control-top-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .mode-tabs {
+        width: 100%;
+      }
+      .mode-tab {
+        flex: 1;
+        justify-content: center;
+        padding: 8px 10px;
+        font-size: 0.78rem;
+      }
+      .quick-tools {
+        justify-content: space-between;
+        width: 100%;
+      }
+      .tool-btn {
+        flex: 1;
+        justify-content: center;
+        font-size: 0.75rem;
+        padding: 7px 8px;
+      }
+
+      .main-layout {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .question-card {
+        padding: 16px;
+        border-radius: var(--radius-md);
+        gap: 14px;
+      }
+      .q-title {
+        font-size: 1.05rem;
+      }
+      .option-btn {
+        padding: 11px 12px;
+        font-size: 0.9rem;
+        gap: 10px;
+      }
+      .opt-key {
+        width: 26px;
+        height: 26px;
+        font-size: 0.8rem;
+      }
+
+      /* On Mobile: Question Grid is a slide-up Bottom Drawer */
+      .sidebar-card {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        top: auto;
+        max-height: 75vh;
+        z-index: 500;
+        border-radius: 20px 20px 0 0;
+        background: var(--bg-surface-elevated);
+        box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.6);
+        border: 1px solid var(--border-subtle);
+        transform: translateY(105%);
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        padding: 16px;
+      }
+      .sidebar-card.open-drawer {
+        transform: translateY(0);
+      }
+      .drawer-backdrop {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(4px);
+        z-index: 499;
+        display: none;
+      }
+      .drawer-backdrop.active {
+        display: block;
+      }
+      .drawer-handle {
+        width: 36px;
+        height: 4px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 2px;
+        margin: -6px auto 10px;
+        cursor: pointer;
+      }
+
+      /* Sticky Mobile Bottom Floating Action Bar */
+      .mobile-bottom-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: var(--bg-surface-elevated);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-top: 1px solid var(--border-subtle);
+        padding: 8px 12px max(8px, env(safe-area-inset-bottom));
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        z-index: 300;
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+      }
+      .mobile-bottom-bar .btn-nav {
+        padding: 8px 12px;
+        font-size: 0.82rem;
+        min-height: 40px;
+      }
+
+      .card-footer {
+        display: none; /* Use sticky mobile bottom bar instead */
+      }
+    }
+
+    @media (min-width: 769px) {
+      .mobile-bottom-bar {
+        display: none !important;
+      }
+      .drawer-backdrop {
+        display: none !important;
+      }
+      .drawer-handle {
+        display: none !important;
+      }
     }
 
     /* Print Styles */
     @media print {
       body { background: white; color: black; }
-      .header, .control-panel, .sidebar-card, .btn-nav, .ambient-glow, .icon-btn { display: none !important; }
+      .header, .control-panel, .sidebar-card, .btn-nav, .ambient-glow, .icon-btn, .mobile-bottom-bar { display: none !important; }
       .app-container { max-width: 100%; padding: 0; }
       .question-card { border: 1px solid #ddd; break-inside: avoid; margin-bottom: 20px; box-shadow: none; }
       .option-btn { border: 1px solid #ccc; background: none !important; color: black !important; }
@@ -1191,6 +1340,9 @@ html_template = '''<!DOCTYPE html>
 
   <!-- Confetti Canvas -->
   <canvas id="confetti-canvas"></canvas>
+
+  <!-- Mobile Drawer Backdrop -->
+  <div class="drawer-backdrop" id="drawer-backdrop" onclick="toggleMobileDrawer()"></div>
 
   <div class="app-container">
     <!-- =========================================================
@@ -1218,7 +1370,7 @@ html_template = '''<!DOCTYPE html>
 
         <!-- Exam Countdown Timer -->
         <div class="timer-display" id="exam-timer" title="Thời gian làm bài còn lại">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="12" cy="12" r="10"></circle>
             <polyline points="12 6 12 12 16 14"></polyline>
           </svg>
@@ -1226,7 +1378,7 @@ html_template = '''<!DOCTYPE html>
         </div>
 
         <!-- Sound Toggle -->
-        <button class="icon-btn" id="btn-toggle-sound" title="Bật/Tắt âm thanh hiệu ứng (M)">
+        <button class="icon-btn" id="btn-toggle-sound" title="Bật/Tắt âm thanh (M)">
           <svg id="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
             <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
@@ -1238,7 +1390,7 @@ html_template = '''<!DOCTYPE html>
           </svg>
         </button>
 
-        <!-- Keyboard Shortcuts Help -->
+        <!-- Keyboard Shortcuts Help (Desktop) -->
         <button class="icon-btn" id="btn-shortcuts" title="Xem danh sách phím tắt (?)">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="12" cy="12" r="10"></circle>
@@ -1248,7 +1400,7 @@ html_template = '''<!DOCTYPE html>
         </button>
 
         <!-- Theme Toggle -->
-        <button class="icon-btn" id="btn-toggle-theme" title="Chuyển đổi giao diện Sáng / Tối">
+        <button class="icon-btn" id="btn-toggle-theme" title="Đổi giao diện Sáng / Tối">
           <svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
@@ -1278,21 +1430,20 @@ html_template = '''<!DOCTYPE html>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
             </svg>
-            Luyện tập (Tức thì)
+            Luyện tập
           </button>
           <button class="mode-tab" id="tab-exam" onclick="setMode('exam')">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <circle cx="12" cy="12" r="10"></circle>
               <polyline points="12 6 12 12 14 14"></polyline>
             </svg>
-            Thi thử (Có bấm giờ)
+            Thi thử (Bấm giờ)
           </button>
         </div>
 
         <!-- Quick Tools -->
         <div class="quick-tools">
-          <!-- View switch: Single Card vs Continuous List -->
-          <button class="tool-btn" id="btn-toggle-view" onclick="toggleViewMode()" title="Chuyển chế độ xem từng câu hoặc danh sách cuộn">
+          <button class="tool-btn" id="btn-toggle-view" onclick="toggleViewMode()" title="Chuyển chế độ xem">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="8" y1="6" x2="21" y2="6"></line>
               <line x1="8" y1="12" x2="21" y2="12"></line>
@@ -1301,11 +1452,10 @@ html_template = '''<!DOCTYPE html>
               <line x1="3" y1="12" x2="3.01" y2="12"></line>
               <line x1="3" y1="18" x2="3.01" y2="18"></line>
             </svg>
-            <span id="view-mode-text">Xem dạng cuộn</span>
+            <span id="view-mode-text">Dạng cuộn</span>
           </button>
 
-          <!-- Shuffle Questions -->
-          <button class="tool-btn" id="btn-shuffle" onclick="shuffleCurrentQuestions()" title="Trộn ngẫu nhiên thứ tự câu hỏi và đáp án">
+          <button class="tool-btn" id="btn-shuffle" onclick="shuffleCurrentQuestions()" title="Trộn câu hỏi và đáp án">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <polyline points="16 3 21 3 21 8"></polyline>
               <line x1="4" y1="20" x2="21" y2="3"></line>
@@ -1313,10 +1463,9 @@ html_template = '''<!DOCTYPE html>
               <line x1="15" y1="15" x2="21" y2="21"></line>
               <line x1="4" y1="4" x2="9" y2="9"></line>
             </svg>
-            Xáo trộn đề
+            Đảo đề
           </button>
 
-          <!-- Reset / Retry -->
           <button class="tool-btn" id="btn-reset" onclick="resetQuiz()" title="Làm lại từ đầu">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
@@ -1330,28 +1479,28 @@ html_template = '''<!DOCTYPE html>
       <!-- Module Chips Filter Carousel -->
       <div class="module-scroll-wrapper" id="module-filters">
         <button class="module-chip active" onclick="filterByModule('ALL')">
-          Tất cả các Module <span class="badge" id="badge-all">79</span>
+          Tất cả <span class="badge" id="badge-all">79</span>
         </button>
         <button class="module-chip" onclick="filterByModule('MODULE 01')">
           M1: Hiểu biết CNTT <span class="badge">20</span>
         </button>
         <button class="module-chip" onclick="filterByModule('MODULE 02')">
-          M2: Sử dụng Máy tính <span class="badge">10</span>
+          M2: Máy tính <span class="badge">10</span>
         </button>
         <button class="module-chip" onclick="filterByModule('MODULE 03')">
-          M3: Xử lý Văn bản (Word) <span class="badge">14</span>
+          M3: Word <span class="badge">14</span>
         </button>
         <button class="module-chip" onclick="filterByModule('MODULE 04')">
-          M4: Bảng tính (Excel) <span class="badge">12</span>
+          M4: Excel <span class="badge">12</span>
         </button>
         <button class="module-chip" onclick="filterByModule('MODULE 05')">
-          M5: Trình chiếu (PowerPoint) <span class="badge">13</span>
+          M5: PowerPoint <span class="badge">13</span>
         </button>
         <button class="module-chip" onclick="filterByModule('MODULE 06')">
-          M6: Internet cơ bản <span class="badge">10</span>
+          M6: Internet <span class="badge">10</span>
         </button>
         <button class="module-chip" onclick="filterByModule('BOOKMARKED')">
-          ⭐ Đã đánh dấu <span class="badge" id="badge-bookmarked">0</span>
+          ⭐ Đã lưu <span class="badge" id="badge-bookmarked">0</span>
         </button>
       </div>
 
@@ -1413,14 +1562,13 @@ html_template = '''<!DOCTYPE html>
 
             <!-- Instant Feedback Banner (Practice Mode) -->
             <div class="feedback-banner" id="feedback-banner">
-              <div style="display:flex; align-items:center; gap:10px;">
+              <div style="display:flex; align-items:center; gap:8px;">
                 <span id="feedback-icon"></span>
                 <span id="feedback-message">Chính xác! Đáp án đúng là A</span>
               </div>
-              <span style="font-size:0.8rem; opacity:0.8;">Nhấn phím [→] để chuyển câu</span>
             </div>
 
-            <!-- Navigation Controls -->
+            <!-- Desktop Navigation Controls -->
             <footer class="card-footer">
               <button class="btn-nav" id="btn-prev" onclick="goToPrevQuestion()">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1429,14 +1577,12 @@ html_template = '''<!DOCTYPE html>
                 Câu trước (←)
               </button>
 
-              <div style="display:flex; gap:10px;">
-                <button class="btn-nav primary" id="btn-next" onclick="goToNextQuestion()">
-                  Câu tiếp (→)
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polyline points="9 18 15 12 9 6"></polyline>
-                  </svg>
-                </button>
-              </div>
+              <button class="btn-nav primary" id="btn-next" onclick="goToNextQuestion()">
+                Câu tiếp (→)
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
             </footer>
           </article>
         </div>
@@ -1447,11 +1593,12 @@ html_template = '''<!DOCTYPE html>
         </div>
       </section>
 
-      <!-- Right side: Question Matrix Grid Sidebar -->
-      <aside class="sidebar-card">
+      <!-- Right side: Question Matrix Grid Sidebar (Drawer on Mobile) -->
+      <aside class="sidebar-card" id="sidebar-matrix">
+        <div class="drawer-handle" onclick="toggleMobileDrawer()"></div>
         <div class="sidebar-header">
           <div class="sidebar-title">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="3" y="3" width="7" height="7"></rect>
               <rect x="14" y="3" width="7" height="7"></rect>
               <rect x="14" y="14" width="7" height="7"></rect>
@@ -1459,13 +1606,16 @@ html_template = '''<!DOCTYPE html>
             </svg>
             Bản đồ câu hỏi
           </div>
-          <select class="grid-filter-select" id="grid-filter-select" onchange="filterGridDisplay(this.value)">
-            <option value="ALL">Tất cả</option>
-            <option value="UNANSWERED">Chưa làm</option>
-            <option value="ANSWERED">Đã làm</option>
-            <option value="WRONG">Câu làm sai</option>
-            <option value="BOOKMARKED">Đã đánh dấu</option>
-          </select>
+          <div style="display:flex; align-items:center; gap:6px;">
+            <select class="grid-filter-select" id="grid-filter-select" onchange="filterGridDisplay(this.value)">
+              <option value="ALL">Tất cả</option>
+              <option value="UNANSWERED">Chưa làm</option>
+              <option value="ANSWERED">Đã làm</option>
+              <option value="WRONG">Câu sai</option>
+              <option value="BOOKMARKED">Đã lưu</option>
+            </select>
+            <button class="icon-btn" onclick="toggleMobileDrawer()" style="width:28px; height:28px;" title="Đóng drawer">✕</button>
+          </div>
         </div>
 
         <!-- 79-question matrix grid -->
@@ -1493,13 +1643,13 @@ html_template = '''<!DOCTYPE html>
           </div>
           <div class="legend-item">
             <span class="legend-dot" style="background: var(--color-bookmark);"></span>
-            <span>Đánh dấu</span>
+            <span>Đã lưu</span>
           </div>
         </div>
 
         <!-- Submit Exam Button -->
         <button class="btn-submit-exam" id="btn-submit-exam" onclick="confirmSubmitExam()">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <polyline points="20 6 9 17 4 12"></polyline>
           </svg>
           Nộp bài & Chấm điểm
@@ -1509,6 +1659,35 @@ html_template = '''<!DOCTYPE html>
   </div>
 
   <!-- =========================================================
+       STICKY BOTTOM NAVIGATION BAR (FOR SMARTPHONES)
+       ========================================================= -->
+  <nav class="mobile-bottom-bar" id="mobile-bottom-bar">
+    <button class="btn-nav" id="btn-mobile-prev" onclick="goToPrevQuestion()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+      Trước
+    </button>
+
+    <button class="btn-nav" id="btn-mobile-drawer-toggle" onclick="toggleMobileDrawer()" style="flex:1.2; background:var(--bg-surface-glass); border-color:var(--border-focus);">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="3" width="7" height="7"></rect>
+        <rect x="14" y="3" width="7" height="7"></rect>
+        <rect x="14" y="14" width="7" height="7"></rect>
+        <rect x="3" y="14" width="7" height="7"></rect>
+      </svg>
+      <span id="mobile-grid-btn-text">Bản đồ (1/79)</span>
+    </button>
+
+    <button class="btn-nav primary" id="btn-mobile-next" onclick="goToNextQuestion()">
+      Tiếp
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </nav>
+
+  <!-- =========================================================
        RESULT & SUMMARY MODAL
        ========================================================= -->
   <div class="modal-backdrop" id="modal-result">
@@ -1516,7 +1695,7 @@ html_template = '''<!DOCTYPE html>
       <button class="modal-close-btn" onclick="closeModal('modal-result')" title="Đóng">✕</button>
       
       <div class="result-score-section">
-        <h2 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 800;">KẾT QUẢ BÀI THI</h2>
+        <h2 style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 800;">KẾT QUẢ BÀI THI</h2>
         
         <div class="score-circle-wrapper">
           <svg class="score-circle-svg" viewBox="0 0 140 140">
@@ -1527,11 +1706,11 @@ html_template = '''<!DOCTYPE html>
         </div>
 
         <div class="score-rating" id="modal-score-rating">Xuất sắc!</div>
-        <p style="color: var(--text-secondary); font-size: 0.9rem;" id="modal-score-detail">Thời gian hoàn thành: 18 phút 30 giây</p>
+        <p style="color: var(--text-secondary); font-size: 0.85rem;" id="modal-score-detail">Thời gian hoàn thành: 18 phút 30 giây</p>
       </div>
 
       <!-- Performance by Module -->
-      <h3 style="font-family: var(--font-display); font-size: 1rem; margin-bottom: 12px; color: var(--text-primary);">
+      <h3 style="font-family: var(--font-display); font-size: 0.95rem; margin-bottom: 10px; color: var(--text-primary);">
         Chi tiết kết quả theo 6 Module:
       </h3>
       <div class="module-breakdown-list" id="modal-module-stats">
@@ -1539,14 +1718,14 @@ html_template = '''<!DOCTYPE html>
       </div>
 
       <div class="modal-actions">
-        <button class="btn-nav primary" style="flex:1; justify-content:center;" onclick="reviewWrongQuestionsOnly()">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <button class="btn-nav primary" style="flex:1; justify-content:center; min-height:44px;" onclick="reviewWrongQuestionsOnly()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M1 4v6h6"></path>
             <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
           </svg>
           Luyện lại các câu sai
         </button>
-        <button class="btn-nav" style="flex:1; justify-content:center;" onclick="closeModal('modal-result')">
+        <button class="btn-nav" style="flex:1; justify-content:center; min-height:44px;" onclick="closeModal('modal-result')">
           Xem lại toàn bộ bài
         </button>
       </div>
@@ -1559,48 +1738,44 @@ html_template = '''<!DOCTYPE html>
   <div class="modal-backdrop" id="modal-shortcuts">
     <div class="modal-box">
       <button class="modal-close-btn" onclick="closeModal('modal-shortcuts')">✕</button>
-      <h2 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; margin-bottom: 12px;">
+      <h2 style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; margin-bottom: 10px;">
         ⌨️ Bảng Phím Tắt Tiện Ích
       </h2>
-      <p style="color: var(--text-secondary); font-size: 0.85rem; margin-bottom: 16px;">
-        Sử dụng phím tắt giúp bạn làm bài trắc nghiệm nhanh và tiện lợi hơn rất nhiều!
+      <p style="color: var(--text-secondary); font-size: 0.8rem; margin-bottom: 14px;">
+        Sử dụng phím tắt giúp bạn làm bài trắc nghiệm nhanh hơn!
       </p>
 
       <table class="shortcut-table">
         <tbody>
           <tr>
             <td><span class="kbd">A</span> <span class="kbd">B</span> <span class="kbd">C</span> <span class="kbd">D</span> hoặc <span class="kbd">1</span> <span class="kbd">2</span> <span class="kbd">3</span> <span class="kbd">4</span></td>
-            <td>Chọn đáp án A, B, C, D tương ứng</td>
+            <td>Chọn đáp án A, B, C, D</td>
           </tr>
           <tr>
             <td><span class="kbd">←</span> hoặc <span class="kbd">J</span></td>
-            <td>Quay lại câu hỏi trước đó</td>
+            <td>Quay lại câu trước</td>
           </tr>
           <tr>
             <td><span class="kbd">→</span> hoặc <span class="kbd">K</span> / <span class="kbd">Enter</span></td>
-            <td>Chuyển sang câu hỏi tiếp theo</td>
+            <td>Chuyển câu tiếp</td>
           </tr>
           <tr>
             <td><span class="kbd">F</span></td>
-            <td>Đánh dấu / Bỏ đánh dấu câu hỏi (Bookmark)</td>
+            <td>Đánh dấu câu (Bookmark)</td>
           </tr>
           <tr>
             <td><span class="kbd">M</span></td>
-            <td>Bật / Tắt âm thanh hiệu ứng</td>
-          </tr>
-          <tr>
-            <td><span class="kbd">?</span></td>
-            <td>Mở bảng hướng dẫn phím tắt này</td>
+            <td>Bật / Tắt âm thanh</td>
           </tr>
           <tr>
             <td><span class="kbd">Esc</span></td>
-            <td>Đóng cửa sổ thông báo / modal</td>
+            <td>Đóng cửa sổ thông báo</td>
           </tr>
         </tbody>
       </table>
 
-      <div style="margin-top: 20px; text-align: right;">
-        <button class="btn-nav primary" onclick="closeModal('modal-shortcuts')">Đã hiểu</button>
+      <div style="margin-top: 18px; text-align: right;">
+        <button class="btn-nav primary" style="flex:none; padding:8px 20px;" onclick="closeModal('modal-shortcuts')">Đã hiểu</button>
       </div>
     </div>
   </div>
@@ -1639,7 +1814,6 @@ html_template = '''<!DOCTYPE html>
         if (!this.ctx) return;
 
         const now = this.ctx.currentTime;
-        // Two-tone cheerful major chord (E5 -> G5 -> C6)
         const notes = [659.25, 783.99, 1046.50];
         notes.forEach((freq, index) => {
           const osc = this.ctx.createOscillator();
@@ -1674,7 +1848,6 @@ html_template = '''<!DOCTYPE html>
         gain.gain.setValueAtTime(0.15, now);
         gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
 
-        // Lowpass filter for pleasant dull buzz
         const filter = this.ctx.createBiquadFilter();
         filter.type = 'lowpass';
         filter.frequency.setValueAtTime(400, now);
@@ -1749,17 +1922,17 @@ html_template = '''<!DOCTYPE html>
       const particles = [];
       const colors = ['#6366f1', '#06b6d4', '#10b981', '#f59e0b', '#ec4899', '#8b5cf6'];
 
-      for (let i = 0; i < 120; i++) {
+      for (let i = 0; i < 90; i++) {
         particles.push({
           x: canvas.width / 2,
           y: canvas.height / 2,
-          radius: Math.random() * 6 + 3,
+          radius: Math.random() * 5 + 3,
           color: colors[Math.floor(Math.random() * colors.length)],
-          vx: (Math.random() - 0.5) * 18,
-          vy: (Math.random() - 0.7) * 16 - 4,
+          vx: (Math.random() - 0.5) * 16,
+          vy: (Math.random() - 0.7) * 15 - 4,
           gravity: 0.35,
           alpha: 1,
-          decay: Math.random() * 0.015 + 0.008,
+          decay: Math.random() * 0.015 + 0.01,
           rotation: Math.random() * 360,
           vRot: (Math.random() - 0.5) * 10
         });
@@ -1805,15 +1978,16 @@ html_template = '''<!DOCTYPE html>
       allQuestions: [...RAW_QUESTIONS],
       activeQuestions: [...RAW_QUESTIONS],
       currentIndex: 0,
-      mode: 'practice', // 'practice' or 'exam'
-      viewMode: 'single', // 'single' or 'list'
+      mode: 'practice',
+      viewMode: 'single',
       currentModule: 'ALL',
-      userAnswers: {}, // { [questionId]: 'A' | 'B' | 'C' | 'D' }
+      userAnswers: {},
       bookmarked: new Set(JSON.parse(localStorage.getItem('quiz_bookmarks') || '[]')),
       streak: 0,
-      examTimeRemaining: 45 * 60, // 45 minutes in seconds
+      examTimeRemaining: 45 * 60,
       examTimerInterval: null,
-      examSubmitted: false
+      examSubmitted: false,
+      isMobileDrawerOpen: false
     };
 
     /* =========================================================
@@ -1824,8 +1998,8 @@ html_template = '''<!DOCTYPE html>
       renderActiveQuestions();
       updateStats();
       setupKeyboardShortcuts();
+      setupTouchSwipeGestures();
 
-      // Listen for window resize for canvas
       window.addEventListener('resize', () => {
         const canvas = document.getElementById('confetti-canvas');
         if (canvas) {
@@ -1836,20 +2010,82 @@ html_template = '''<!DOCTYPE html>
     });
 
     function loadPreferences() {
-      // Sound pref
       const savedSound = localStorage.getItem('quiz_sound');
       if (savedSound !== null) {
         sound.enabled = savedSound === 'true';
         updateSoundButtonIcon();
       }
 
-      // Theme pref
       const savedTheme = localStorage.getItem('quiz_theme') || 'dark';
       document.documentElement.setAttribute('data-theme', savedTheme);
       updateThemeButtonIcon(savedTheme);
 
-      // Bookmark count
       updateBookmarkBadge();
+    }
+
+    /* =========================================================
+       TOUCH SWIPE GESTURES FOR MOBILE (← SWIPE →)
+       ========================================================= */
+    function setupTouchSwipeGestures() {
+      let touchStartX = 0;
+      let touchStartY = 0;
+      let touchEndX = 0;
+      let touchEndY = 0;
+
+      const card = document.getElementById('current-question-card');
+      if (!card) return;
+
+      card.addEventListener('touchstart', e => {
+        touchStartX = e.changedTouches[0].screenX;
+        touchStartY = e.changedTouches[0].screenY;
+      }, { passive: true });
+
+      card.addEventListener('touchend', e => {
+        touchEndX = e.changedTouches[0].screenX;
+        touchEndY = e.changedTouches[0].screenY;
+        handleSwipeGesture();
+      }, { passive: true });
+
+      function handleSwipeGesture() {
+        const diffX = touchEndX - touchStartX;
+        const diffY = touchEndY - touchStartY;
+
+        // Ensure horizontal swipe is dominant and exceeds threshold (50px)
+        if (Math.abs(diffX) > Math.abs(diffY) && Math.abs(diffX) > 50) {
+          if (diffX < 0) {
+            // Swiped left -> Next question
+            goToNextQuestion();
+          } else {
+            // Swiped right -> Prev question
+            goToPrevQuestion();
+          }
+        }
+      }
+    }
+
+    /* =========================================================
+       MOBILE DRAWER CONTROLS
+       ========================================================= */
+    function toggleMobileDrawer() {
+      const sidebar = document.getElementById('sidebar-matrix');
+      const backdrop = document.getElementById('drawer-backdrop');
+      state.isMobileDrawerOpen = !state.isMobileDrawerOpen;
+
+      if (state.isMobileDrawerOpen) {
+        sidebar.classList.add('open-drawer');
+        backdrop.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      } else {
+        sidebar.classList.remove('open-drawer');
+        backdrop.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    }
+
+    function closeMobileDrawer() {
+      if (state.isMobileDrawerOpen) {
+        toggleMobileDrawer();
+      }
     }
 
     /* =========================================================
@@ -1872,23 +2108,26 @@ html_template = '''<!DOCTYPE html>
       if (state.viewMode === 'list') {
         renderListView();
       }
+
+      // Update mobile bottom bar indicators
+      const mobileBtnText = document.getElementById('mobile-grid-btn-text');
+      if (mobileBtnText) {
+        mobileBtnText.textContent = `Bản đồ (${state.currentIndex + 1}/${state.activeQuestions.length})`;
+      }
     }
 
     function renderSingleCard() {
       const q = state.activeQuestions[state.currentIndex];
       if (!q) return;
 
-      // Update Header Badges
-      document.getElementById('q-badge').textContent = `Câu ${state.currentIndex + 1} / ${state.activeQuestions.length} (Gốc: Câu ${q.doc_num})`;
+      document.getElementById('q-badge').textContent = `Câu ${state.currentIndex + 1} / ${state.activeQuestions.length}`;
       document.getElementById('q-module-tag').textContent = q.module;
       document.getElementById('q-title').textContent = q.question;
 
-      // Bookmark button state
       const isBookmarked = state.bookmarked.has(q.id);
       const btnBookmark = document.getElementById('btn-card-bookmark');
       btnBookmark.classList.toggle('bookmarked', isBookmarked);
 
-      // Render Options A, B, C, D
       const optionsContainer = document.getElementById('options-container');
       optionsContainer.innerHTML = '';
 
@@ -1910,8 +2149,9 @@ html_template = '''<!DOCTYPE html>
           } else if (optKey === userAnswer) {
             optBtn.classList.add('is-wrong');
             statusIconHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>`;
+          } else {
+            optBtn.classList.add('disabled');
           }
-          optBtn.classList.add('disabled');
         } else if (state.mode === 'exam') {
           if (state.examSubmitted) {
             if (optKey === q.answer) {
@@ -1935,7 +2175,6 @@ html_template = '''<!DOCTYPE html>
         optionsContainer.appendChild(optBtn);
       });
 
-      // Feedback banner in practice mode
       const feedbackBanner = document.getElementById('feedback-banner');
       if (state.mode === 'practice' && isAnswered) {
         const isCorrect = userAnswer === q.answer;
@@ -1945,15 +2184,23 @@ html_template = '''<!DOCTYPE html>
           : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>`;
         
         document.getElementById('feedback-message').innerHTML = isCorrect 
-          ? `Chính xác! Đáp án <strong>${q.answer}</strong> là câu trả lời đúng.`
-          : `Rất tiếc! Bạn chọn <strong>${userAnswer}</strong>. Đáp án đúng phải là <strong>${q.answer}: ${escapeHtml(q.options[q.answer])}</strong>.`;
+          ? `Chính xác! Đáp án đúng là <strong>${q.answer}</strong>`
+          : `Bạn chọn <strong>${userAnswer}</strong>. Đáp án đúng: <strong>${q.answer}: ${escapeHtml(q.options[q.answer])}</strong>`;
       } else {
         feedbackBanner.style.display = 'none';
       }
 
-      // Update Navigation Buttons
-      document.getElementById('btn-prev').disabled = state.currentIndex === 0;
-      document.getElementById('btn-next').disabled = state.currentIndex === state.activeQuestions.length - 1;
+      // Update Desktop and Mobile Nav Buttons
+      const isFirst = state.currentIndex === 0;
+      const isLast = state.currentIndex === state.activeQuestions.length - 1;
+      
+      document.getElementById('btn-prev').disabled = isFirst;
+      document.getElementById('btn-next').disabled = isLast;
+
+      const mPrev = document.getElementById('btn-mobile-prev');
+      const mNext = document.getElementById('btn-mobile-next');
+      if (mPrev) mPrev.disabled = isFirst;
+      if (mNext) mNext.disabled = isLast;
     }
 
     function renderMatrixGrid() {
@@ -1987,6 +2234,7 @@ html_template = '''<!DOCTYPE html>
 
         btn.onclick = () => {
           sound.playClick();
+          closeMobileDrawer();
           goToQuestion(idx);
         };
         grid.appendChild(btn);
@@ -2039,7 +2287,7 @@ html_template = '''<!DOCTYPE html>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
             </button>
           </header>
-          <h3 class="q-title" style="font-size:1.1rem;">${q.question}</h3>
+          <h3 class="q-title" style="font-size:1.05rem;">${q.question}</h3>
           <div class="options-grid">${optionsHTML}</div>
         `;
         listContainer.appendChild(card);
@@ -2053,7 +2301,6 @@ html_template = '''<!DOCTYPE html>
       const q = state.allQuestions.find(item => item.id === questionId);
       if (!q) return;
 
-      // In practice mode or after exam submission, don't reselect if already answered
       if (state.mode === 'practice' && state.userAnswers[questionId] !== undefined) {
         return;
       }
@@ -2089,6 +2336,7 @@ html_template = '''<!DOCTYPE html>
         sound.playClick();
         state.currentIndex--;
         renderActiveQuestions();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }
 
@@ -2097,6 +2345,7 @@ html_template = '''<!DOCTYPE html>
         sound.playClick();
         state.currentIndex++;
         renderActiveQuestions();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }
 
@@ -2106,6 +2355,8 @@ html_template = '''<!DOCTYPE html>
         if (state.viewMode === 'list') {
           const el = document.getElementById(`q-card-list-${index}`);
           if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
         }
         renderActiveQuestions();
       }
@@ -2185,12 +2436,12 @@ html_template = '''<!DOCTYPE html>
       if (state.viewMode === 'list') {
         singleContainer.style.display = 'none';
         listContainer.classList.add('active');
-        text.textContent = 'Xem từng câu';
+        text.textContent = 'Từng câu';
         renderListView();
       } else {
         singleContainer.style.display = 'block';
         listContainer.classList.remove('active');
-        text.textContent = 'Xem dạng cuộn';
+        text.textContent = 'Dạng cuộn';
         renderSingleCard();
       }
     }
@@ -2199,7 +2450,6 @@ html_template = '''<!DOCTYPE html>
       sound.playClick();
       state.currentModule = moduleKey;
 
-      // Update active chip
       const chips = document.querySelectorAll('.module-chip');
       chips.forEach(chip => chip.classList.remove('active'));
       event?.currentTarget?.classList.add('active');
@@ -2236,7 +2486,6 @@ html_template = '''<!DOCTYPE html>
 
     function shuffleCurrentQuestions() {
       sound.playClick();
-      // Fisher-Yates Shuffle
       for (let i = state.activeQuestions.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [state.activeQuestions[i], state.activeQuestions[j]] = [state.activeQuestions[j], state.activeQuestions[i]];
@@ -2246,7 +2495,7 @@ html_template = '''<!DOCTYPE html>
     }
 
     function resetQuiz() {
-      if (confirm('Bạn có chắc muốn đặt lại toàn bộ bài thi và làm lại từ đầu?')) {
+      if (confirm('Bạn có chắc muốn đặt lại bài thi và làm lại từ đầu?')) {
         sound.playClick();
         state.userAnswers = {};
         state.streak = 0;
@@ -2305,14 +2554,15 @@ html_template = '''<!DOCTYPE html>
       const answered = state.activeQuestions.filter(q => state.userAnswers[q.id] !== undefined).length;
       const unanswered = total - answered;
 
-      let msg = `Bạn đã hoàn thành ${answered}/${total} câu.`;
+      let msg = `Bạn đã làm ${answered}/${total} câu.`;
       if (unanswered > 0) {
-        msg += ` Còn ${unanswered} câu chưa làm. Bạn có chắc muốn nộp bài?`;
+        msg += ` Còn ${unanswered} câu chưa làm. Bạn có muốn nộp bài?`;
       } else {
         msg += ' Bạn có chắc chắn muốn nộp bài để chấm điểm?';
       }
 
       if (confirm(msg)) {
+        closeMobileDrawer();
         submitExam();
       }
     }
@@ -2321,7 +2571,6 @@ html_template = '''<!DOCTYPE html>
       stopExamTimer();
       state.examSubmitted = true;
 
-      // Calculate score
       let correctCount = 0;
       const moduleStats = {};
 
@@ -2341,13 +2590,11 @@ html_template = '''<!DOCTYPE html>
       const total = state.activeQuestions.length;
       const percentage = Math.round((correctCount / total) * 100);
 
-      // Play victory sound & confetti
       if (percentage >= 70) {
         sound.playVictory();
         triggerConfetti();
       }
 
-      // Update Modal
       document.getElementById('modal-score-number').textContent = `${correctCount}/${total}`;
       
       let rating = 'Cần cố gắng thêm!';
@@ -2367,14 +2614,12 @@ html_template = '''<!DOCTYPE html>
       ratingEl.textContent = `${rating} (${percentage}%)`;
       ratingEl.style.color = color;
 
-      // Animated circle progress
       const circle = document.getElementById('modal-score-progress');
-      const circumference = 2 * Math.PI * 60; // r = 60 => 377
+      const circumference = 2 * Math.PI * 60;
       const offset = circumference - (percentage / 100) * circumference;
       circle.style.strokeDashoffset = offset;
       circle.style.stroke = color;
 
-      // Module breakdown HTML
       const modContainer = document.getElementById('modal-module-stats');
       modContainer.innerHTML = '';
 
@@ -2449,7 +2694,6 @@ html_template = '''<!DOCTYPE html>
        ========================================================= */
     function setupKeyboardShortcuts() {
       window.addEventListener('keydown', e => {
-        // If typing in an input, ignore
         if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
 
         const key = e.key.toUpperCase();
@@ -2474,16 +2718,12 @@ html_template = '''<!DOCTYPE html>
           openModal('modal-shortcuts');
         } else if (key === 'ESCAPE') {
           closeAllModals();
+          closeMobileDrawer();
         }
       });
 
-      // Sound toggle btn
       document.getElementById('btn-toggle-sound').onclick = toggleSound;
-
-      // Theme toggle btn
       document.getElementById('btn-toggle-theme').onclick = toggleTheme;
-
-      // Shortcuts btn
       document.getElementById('btn-shortcuts').onclick = () => openModal('modal-shortcuts');
     }
 
@@ -2547,4 +2787,4 @@ html_template = '''<!DOCTYPE html>
 with open('index.html', 'w', encoding='utf-8') as f:
     f.write(html_template)
 
-print(f"Successfully generated index.html ({len(html_template)} bytes)")
+print(f"Successfully generated updated mobile-responsive index.html ({len(html_template)} bytes)")
