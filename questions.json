@@ -1,0 +1,1108 @@
+[
+  {
+    "id": 1,
+    "doc_num": 10,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Đâu là phần mềm?",
+    "options": {
+      "A": "Google Chrome",
+      "B": "Máy in",
+      "C": "Máy Scan",
+      "D": "HDD"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 2,
+    "doc_num": 12,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "CPU nằm ở phần nào của máy tính?",
+    "options": {
+      "A": "Case máy tính",
+      "B": "Màn hình",
+      "C": "Chuột",
+      "D": "Bàn phím"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "doc_num": 19,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Vi xử lý thế hệ Core 2 Duo của Intel được tích hợp bao nhiêu nhân xử lí?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 4,
+    "doc_num": 20,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Màn hình được kết nối với máy tính thông qua cổng nào sau đây?",
+    "options": {
+      "A": "LPT",
+      "B": "VGA",
+      "C": "Firewire",
+      "D": "COM"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 5,
+    "doc_num": 23,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Máy tính nào nhỏ gọn, dễ dàng mang đi nhất?",
+    "options": {
+      "A": "Máy chủ",
+      "B": "Máy để bàn",
+      "C": "Máy xách tay",
+      "D": "Máy tính bảng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 6,
+    "doc_num": 24,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Đâu là thiết bị ngoại vi?",
+    "options": {
+      "A": "RAM",
+      "B": "CPU",
+      "C": "Máy in",
+      "D": "Mainboard"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 7,
+    "doc_num": 25,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Đâu là thiết bị nội vi?",
+    "options": {
+      "A": "Màn hình",
+      "B": "RAM",
+      "C": "Máy in",
+      "D": "Bàn phím"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 8,
+    "doc_num": 29,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Máy in laze sử dụng loại mực nào?",
+    "options": {
+      "A": "Mực bột",
+      "B": "Mực nước",
+      "C": "Băng mực",
+      "D": "Không dùng mực"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 9,
+    "doc_num": 30,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Máy in phun sử dụng loại mực nào?",
+    "options": {
+      "A": "Mực bột",
+      "B": "Mực nước",
+      "C": "Băng mực",
+      "D": "Không dùng mực"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "doc_num": 31,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Máy in kim sử dụng loại mực nào?",
+    "options": {
+      "A": "Mực bột",
+      "B": "Mực nước",
+      "C": "Băng mực",
+      "D": "Không dùng mực"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "doc_num": 36,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Khi lựa chọn cấu hình cho máy tính, thiết bị cần quan tâm đầu tiên là?",
+    "options": {
+      "A": "CPU",
+      "B": "RAM",
+      "C": "Mainboard",
+      "D": "Màn hình"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "doc_num": 45,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Nguồn điện trong văn phòng không ổn định và thường xuyên xảy ra sự cố. Người kỹ thuật nên làm gì để bảo vệ máy tính?",
+    "options": {
+      "A": "Chỉ dùng máy tính trong lúc điện bình thường",
+      "B": "Yêu cầu thay đổi hệ thống điện",
+      "C": "Dùng máy phát điện dự phòng",
+      "D": "Dùng bộ lưu điện (UPS)"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "doc_num": 48,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Nguyên nhân nào dưới đây có thể gây ra cháy RAM?",
+    "options": {
+      "A": "Điện áp quá cao",
+      "B": "Gắn RAM không đồng bộ với mainboard",
+      "C": "Tháo lắp RAM khi nguồn đang hoạt động",
+      "D": "RAM có bus lớn hơn FSB của mainboard"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "doc_num": 55,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Khi khởi động máy tính, phần mềm nào sẽ được thực hiện trước?",
+    "options": {
+      "A": "Hệ điều hành",
+      "B": "Phần mềm gõ tiếng Việt",
+      "C": "Chương trình diệt Virus máy tính",
+      "D": "Phần mềm Word, Excel"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "doc_num": 57,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Loại máy tính nào thường có giá thành cao nhất?",
+    "options": {
+      "A": "Máy tính để bàn",
+      "B": "Máy tính xách tay",
+      "C": "Máy chủ",
+      "D": "Máy tính cầm tay"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "doc_num": 59,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Đâu là phần mềm xử lý văn bản?",
+    "options": {
+      "A": "MS Excel",
+      "B": "MS Word",
+      "C": "MS Powpoint",
+      "D": "MS Access"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "doc_num": 69,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Thiết bị nào cung cấp các dịch vụ mạng cho các máy trạm hoạt động trong mạng LAN?",
+    "options": {
+      "A": "Máy chủ",
+      "B": "Rack",
+      "C": "Máy trạm",
+      "D": "Switch"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "doc_num": 77,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Thiết bị nào được thay thế khi dùng màn hình cảm ứng?",
+    "options": {
+      "A": "Chuột",
+      "B": "Máy quyét",
+      "C": "Máy in",
+      "D": "Microphone"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "doc_num": 111,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Hệ điều hành là gì?",
+    "options": {
+      "A": "Phần mềm hệ thống",
+      "B": "Phần mềm ứng dụng",
+      "C": "Phần mềm quản lý",
+      "D": "Phần mềm công cụ"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "doc_num": 123,
+    "module": "MODULE 01: HIỂU BIẾT VỀ CÔNG NGHỆ THÔNG TIN CƠ BẢN",
+    "question": "Để truy cập vào một trang Web chúng ta cần phải biết?",
+    "options": {
+      "A": "Hệ điều hành đang sử dụng",
+      "B": "Tên miền của trang Web",
+      "C": "Trang web đó của nước nào",
+      "D": "Tên máy chủ Web Server"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "doc_num": 1,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Phần mềm ứng dụng nào dùng để tạo bài thuyết trình?",
+    "options": {
+      "A": "Word",
+      "B": "Excel",
+      "C": "Photoshop",
+      "D": "Powerpoint"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "doc_num": 8,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Phím ESC có chức năng gì?",
+    "options": {
+      "A": "Hủy bỏ (cancel) một hoạt động đang thực hiện",
+      "B": "Tạo khoảng cách giữa các ký tự",
+      "C": "Xóa ký tự trắng",
+      "D": "Vào Bios khi khởi động máy tính"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "doc_num": 9,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Phím Print Screen có chức năng gì?",
+    "options": {
+      "A": "Chụp một vùng đƣợc lựa chọn",
+      "B": "Chụp toàn bộ màn hình Desktop",
+      "C": "Chụp toàn bộ màn hình đang hiển thị",
+      "D": "Chụp toàn bộ một trang Web"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "doc_num": 14,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Lựa chọn bảng mã để gõ tiếng Việt với phông chữ là Times New Roman.",
+    "options": {
+      "A": "TCVN3",
+      "B": "VNI",
+      "C": "Unicode",
+      "D": "Tất cả đều đúng"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "doc_num": 15,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Trong bảng điều khiển phần mềm Unikey. Bảng mã chọn là Unicode thì kiểu gõ lựa chọn để gõ tiếng Việt là gì?",
+    "options": {
+      "A": "Tự định nghĩa",
+      "B": "VNI",
+      "C": "VIQR",
+      "D": "Telex"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 26,
+    "doc_num": 34,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Để phân loại nội dung theo kiểu trong một thư mục, người dùng chọn cột nào?",
+    "options": {
+      "A": "Name",
+      "B": "Size",
+      "C": "Type",
+      "D": "Title"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 27,
+    "doc_num": 36,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Để bật máy tính ngƣời dùng sử dụng cách nào sau đây?",
+    "options": {
+      "A": "Nhấn nút Power trên thùng máy tính",
+      "B": "Nhấn nút Restart trên thùng máy tính",
+      "C": "Cắm dây nguồn vào ổ điện",
+      "D": "Mở lắp thùng máy tính"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 28,
+    "doc_num": 49,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Để chuyển sang tài khoản ngƣời dùng khác mà không cần đăng xuất khỏi tài khoản hiện hành. Ngƣời dùng lựa chọn cách nào sau đây?",
+    "options": {
+      "A": "Chọn Lock",
+      "B": "Chọn Switch user",
+      "C": "Chọn Log off",
+      "D": "Chọn Restart"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 29,
+    "doc_num": 62,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Để chọn toàn bộ tệp tin và thƣ mục trong ổ đĩa D, ngƣời dùng nhấn tổ hợp phím nào sau đây?",
+    "options": {
+      "A": "Ctrl + A",
+      "B": "Window+A",
+      "C": "Alt+Ac",
+      "D": "Shift+A"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 30,
+    "doc_num": 65,
+    "module": "MODULE 02: SỬ DỤNG MÁY TÍNH CƠ BẢN",
+    "question": "Để đóng một cửa sổ ứng dụng đang làm việc ngƣời dùng sử dụng tổ hợp phím nào sau đây?",
+    "options": {
+      "A": "Alt+F4",
+      "B": "Alt+Esc",
+      "C": "Window+F4",
+      "D": "Ctrl +F4"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 31,
+    "doc_num": 1,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Trong soạn thảo văn bản, người dùng sử dụng phím Enter khi nào?",
+    "options": {
+      "A": "Khi mở văn bản lần đầu tiên và muốn chuyển đến vùng tiêu đề trên",
+      "B": "Khi đến cuối của một đoạn văn bản hoặc khi muốn chèn thêm một dòng trống",
+      "C": "Khi đến tới chữ cuối cùng của dòng đầu tiên và để chuyển xuống dòng tiếp theo",
+      "D": "Khi đến chữ cuối cùng của mỗi dòng nhưng tại lề phải"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 32,
+    "doc_num": 2,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Phím tắt nào sau đây để đưa con trỏ chuột về vị trí đầu tiên của văn bản?",
+    "options": {
+      "A": "PgDn",
+      "B": "Ctrl+Down Arrow",
+      "C": "Ctrl+Home",
+      "D": "Home"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 33,
+    "doc_num": 3,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Phím tắt hoặc tổ hợp phím nào sau đây để đưa con trỏ chuột về vị trí đầu dòng của dòng văn bản hiện tại?",
+    "options": {
+      "A": "PgDn",
+      "B": "Ctrl+Down Arrow",
+      "C": "Ctrl+Home",
+      "D": "Home"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 34,
+    "doc_num": 4,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Phím tắt hoặc tổ hợp phím nào sau đây chuyển con trỏ chuột đến trang tiếp ngay sau trang hiện tại?",
+    "options": {
+      "A": "PgDn",
+      "B": "Ctrl+Down Arrow",
+      "C": "Ctrl+Home",
+      "D": "Home"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 35,
+    "doc_num": 9,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Đâu là tên mở rộng định danh của tài liệu Word 2010?",
+    "options": {
+      "A": ".doc",
+      "B": ".pdx",
+      "C": ".docx",
+      "D": ".pdf"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 36,
+    "doc_num": 10,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Lựa chọn tổ hợp phím tắt nào để căn lề giữa cho văn bản?",
+    "options": {
+      "A": "Ctrl + E",
+      "B": "Ctrl + F",
+      "C": "Ctrl + R",
+      "D": "Ctrl + L"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 37,
+    "doc_num": 25,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Chức năng nào quyết định kích thước trang giấy mặc định trong hệ thống?",
+    "options": {
+      "A": "Page Layout",
+      "B": "Word Options/ Advanced",
+      "C": "Printer settings",
+      "D": "Language and Regional settings for your system"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 38,
+    "doc_num": 26,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Mục đích của việc thiết lập lề giấy là gì?",
+    "options": {
+      "A": "Để xác định khoảng cách giữa các cạnh của giấy và phần văn bản in",
+      "B": "Để thay đổi hướng văn bản trên trang",
+      "C": "Để xác định các loại máy in đã cài đặt trên hệ thống",
+      "D": "Để tập trung tất cả các dòng văn bản theo chiều ngang"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 39,
+    "doc_num": 40,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Để đưa con trỏ nhập về cuối dòng hiện tại, nhấn phím hoặc tổ hợp phím nào?",
+    "options": {
+      "A": "Enter",
+      "B": "End",
+      "C": "Home",
+      "D": "Ctrl+End"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 40,
+    "doc_num": 41,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Để chọn toàn bộ văn bản, nhấn tổ hợp phím nào?",
+    "options": {
+      "A": "Ctrl+S",
+      "B": "Ctrl+A",
+      "C": "Alt+B",
+      "D": "Crtl+Alt+A"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 41,
+    "doc_num": 50,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Sử dụng phím tắt nào sau đây để tạo một tài liệu trắng mới?",
+    "options": {
+      "A": "Ctrl+B",
+      "B": "Ctrl+N",
+      "C": "Shift+N",
+      "D": "F8"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 42,
+    "doc_num": 51,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Sử dụng phím tắt nào sau đây để hiển thị hộp thoại Font?",
+    "options": {
+      "A": "Shift+F5",
+      "B": "F8",
+      "C": "F4",
+      "D": "Ctrl+D"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 43,
+    "doc_num": 66,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Trong soạn thảo với MS-Word 2010, tổ hợp phím Ctrl - H có tác dụng gì?",
+    "options": {
+      "A": "Tạo tệp văn bản mới",
+      "B": "Chức năng thay thế trong soạn thảo",
+      "C": "Định dạng chữ hoa",
+      "D": "Chức năng tìm kiếm văn bản"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 44,
+    "doc_num": 67,
+    "module": "MODULE 03: XỬ LÝ VĂN BẢN CƠ BẢN",
+    "question": "Trong MS-Word 2010, tổ hợp phím nào cho phép ngay lập tức đưa con trỏ về đầu dòng văn bản?",
+    "options": {
+      "A": "Shift+Home",
+      "B": "Atl+Home",
+      "C": "Ctrl+Home",
+      "D": "Ctrl+Alt+Home"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 45,
+    "doc_num": 2,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Cửa sổ MS-Excel 2010 thuộc loại nào?",
+    "options": {
+      "A": "Cửa sổ ứng dụng",
+      "B": "Cửa sổ tư liệu",
+      "C": "Cửa sổ thư mục",
+      "D": "Cửa sổ danh sách"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 46,
+    "doc_num": 5,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Trong bảng tính MS-Excel 2010, giao của một hàng và một cột được gọi là gì?",
+    "options": {
+      "A": "Dữ liệu",
+      "B": "Ô",
+      "C": "Trường",
+      "D": "Công thức"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 47,
+    "doc_num": 6,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Thanh tiêu đề trong MS-Excel 2010 có tính năng gì?",
+    "options": {
+      "A": "Cung cấp các nút thao tác nhanh.",
+      "B": "Cho biết tên chương trình ứng dụng, tên tệp tin.",
+      "C": "Gồm ô Name Box hiển thị tọa độ ô soạn thảo và nội dung dữ liệu của ô.",
+      "D": "Cung cấp các nhóm lệnh làm việc với bảng tính gồm các thẻ (Tab)"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 48,
+    "doc_num": 11,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Muốn chọn nhiều tệp tin không kề nhau để mở các file đó trong MS-Excel 2010, người dùng thực hiện cách nào sau đây?",
+    "options": {
+      "A": "Chọn tệp tin đầu tiên muốn mở, giữ phím Ctrl sau đó nhấn chuột vào các tệp tin khác",
+      "B": "Chọn tệp tin đầu tiên muốn mở, giữ phím Shift sau đó nhấn chuột vào các tệp tin khác",
+      "C": "Chọn tệp tin đầu tiên muốn mở, giữ phím Alt  sau đó nhấn chuột vào các tệp tin khác",
+      "D": "Chọn tệp tin đầu tiên muốn mở, giữ phím Ctrl + Alt  sau đó nhấn chuột vào các tệp tin khác"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 49,
+    "doc_num": 15,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Sử dụng chức năng trợ giúp trong MS-Excel 2010, người dùng nhấn phím gì?",
+    "options": {
+      "A": "F1",
+      "B": "F2",
+      "C": "F4",
+      "D": "F5"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 50,
+    "doc_num": 19,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Tập tin khuôn mẫu (Template) trong Excel 2010, có định dạng đuôi là gì?",
+    "options": {
+      "A": ".xlsx",
+      "B": ".xltx",
+      "C": ".htm",
+      "D": ".txt"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 51,
+    "doc_num": 20,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Trong khi làm việc với MS-Excel 2010, muốn lưu bảng tính hiện thời vào đĩa, người dùng lựa chọn cách nào sau đây?",
+    "options": {
+      "A": "Chọn File  chọn  Save",
+      "B": "Vào menu Home chọn Save",
+      "C": "Vào menu Insert chọn Save",
+      "D": "Vào menu  Data chọn Save"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 52,
+    "doc_num": 42,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Trong bảng tính Excel, tại ô A2 có sẵn dãy kí tự \"1SPKTHY2\". Nếu sử dụng nút điền để điền dữ liệu đến các cột B2, C2, D2, E2; thì kết quả nhận được tại ô E2 là:",
+    "options": {
+      "A": "1SPKTHY6",
+      "B": "5SPKTHY6",
+      "C": "5SPKTHY2",
+      "D": "1SPKTHY2"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 53,
+    "doc_num": 45,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Để hiện một dòng, một cột trong MS-Excel 2010 người dùng chọn thao tác nào?",
+    "options": {
+      "A": "Chọn dòng/ cột đó, phải chuột chọn Hide",
+      "B": "Chọn dòng/ cột đó, chọn View - Hide",
+      "C": "Chọn dòng/ cột đó, phải chuột chọn UnHide",
+      "D": "Chọn dòng/ cột đó, chọn View - UnHide"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 54,
+    "doc_num": 46,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Muốn xoá một hàng trong MS-Excel 2010, người dùng lựa chọn cách nào sau đây?",
+    "options": {
+      "A": "Chọn một ô trong hàng, nhấn chuột trái, chọn Delete",
+      "B": "Chọn một ô trong hàng, nhấn chuột phải, chọn Format Cells",
+      "C": "Chọn một ô trong hàng, nhấn chuột phải, chọn Clear Content",
+      "D": "Chọn cả hàng, nhấn chuột phải, chọn Delete"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 55,
+    "doc_num": 47,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Để chèn thêm một dòng vào bảng tính người dùng lựa chọn cách nào sau đây?",
+    "options": {
+      "A": "Chọn một ô trong hàng, nhấn chuột phải, chọn Format Cells",
+      "B": "Chọn một hàng, nhấn chuột phải, chọn Insert",
+      "C": "Nhấn tổ hợp phím Ctrl + H",
+      "D": "Nhấn tổ hợp phím Ctrl + G"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 56,
+    "doc_num": 48,
+    "module": "MODULE 04: SỬ DỤNG BẢNG TÍNH CƠ BẢN",
+    "question": "Để chèn thêm một cột vào bảng tính người dùng lựa chọn cách nào sau đây?",
+    "options": {
+      "A": "Chọn một ô trong cột, nhấn chuột phải chọn Format Cells",
+      "B": "Chọn một cột, nhấn chuột phải chọn Insert",
+      "C": "Nhấn tổ hợp phím Ctrl + H",
+      "D": "Nhấn tổ hợp phím Ctrl + G"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 57,
+    "doc_num": 1,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Thao tác nào sau đây dùng để thêm lệnh thường dùng vào Quick Access Toolbar?",
+    "options": {
+      "A": "Nhấn chuột phải vào lệnh đó trên thanh Ribbon/ chọn Add to Quick Access Toolbar",
+      "B": "Nhấn chuột phải vào thanh  Quick Access Toolbar / chọn Add to Quick Access Toolbar",
+      "C": "Chọn Insert/ chọn Add to Quick Access Toolbar",
+      "D": "Cả 3 cách trên đều sai"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 58,
+    "doc_num": 2,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Chức năng Ribbon là gì?",
+    "options": {
+      "A": "Chức năng của Ribbon là sự kết hợp của thanh thực đơn và các thanh công cụ, được trình bày trong các ngăn (tab) chứa nút và danh sách lệnh.",
+      "B": "Chức năng của Ribbon là sự kết hợp của thanh thực đơn và các nút lệnh.",
+      "C": "Dùng để chứa các lệnh tắt của các lệnh thông dụng nhất.",
+      "D": "Thể hiện tên của chương trình đang chạy là PowerPoint và tên của bài trình diễn hiện hành"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 59,
+    "doc_num": 3,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Để chuyển qua giữa các chế độ View ta làm thế nào?",
+    "options": {
+      "A": "Nhấn tổ hợp phím Shift + Tab",
+      "B": "Chọn tab View, hoặc chọn view buttons ở bên phải phía dưới của màn hình.",
+      "C": "Nhấn tổ hợp phím Alt+ Tab",
+      "D": "Cả 3 cách trên đều đúng"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 60,
+    "doc_num": 4,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Để sử dụng chế độ trình chiếu toàn màn hình, các Slide sẽ lần lượt xuất hiện theo thứ tự của chúng thì phải làm thế nào?",
+    "options": {
+      "A": "Tab View/ chọn Slide Sorter View",
+      "B": "Tab View/ chọn Normal View",
+      "C": "Tab View/ chọn Slide Show",
+      "D": "Tab View/ chọn Notes Page"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 61,
+    "doc_num": 5,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Người dùng làm gì để sử dụng chế độ thêm ghi chú vào Slide?",
+    "options": {
+      "A": "Tab View/ chọn Slide Sorter View",
+      "B": "Tab View/ chọn Normal View",
+      "C": "Tab View/ chọn Slide Show",
+      "D": "Tab View/ chọn Notes Page"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 62,
+    "doc_num": 6,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Để bắt đầu trình chiếu từ Slide hiện hành, người dùng nhấn phím …",
+    "options": {
+      "A": "Alt+F5",
+      "B": "Shift+F5",
+      "C": "Ctrl+F5",
+      "D": "F5"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 63,
+    "doc_num": 8,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Để hiển thị thanh thước ngang và dọc ta thực hiện các thao tác nào?",
+    "options": {
+      "A": "Thẻ View/ trong nhóm Show chọn Ruler",
+      "B": "Chọn tab ReView/ chọn Ruler",
+      "C": "Chọn tab ReView/ trong nhóm Show  chọn Ruler",
+      "D": "Cả 3 cách trên đều sai"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 64,
+    "doc_num": 16,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Để sử dụng chức năng trợ giúp trên Power Point 2010, người dùng …",
+    "options": {
+      "A": "Nhấn tổ hợp phím Alt+F5",
+      "B": "Nhấn tổ hợp phím Alt+F1",
+      "C": "Nhấn phím F1",
+      "D": "Nhấn tổ hợp phím Shift +F1"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 65,
+    "doc_num": 19,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Để kết thúc việc trình chiếu trên Power Point sử dụng phím nào?",
+    "options": {
+      "A": "F10",
+      "B": "ESC",
+      "C": "END",
+      "D": "ENTER"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 66,
+    "doc_num": 43,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Để tạo bài trình diễn trống, ta nhấn tổ hợp phím:",
+    "options": {
+      "A": "Ctrl +N",
+      "B": "Ctrl+N+B",
+      "C": "Alt+N",
+      "D": "Alt+N+B"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 67,
+    "doc_num": 44,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Để tạo bài trình diễn từ mẫu có sẵn, người dùng cần làm gì?",
+    "options": {
+      "A": "Chọn thẻ File Chọn New Chọn Blank Template Nhấn Creat",
+      "B": "Chọn thẻ File  Chọn New Chọn Sample Templates  Nhấn Creat",
+      "C": "Ctrl+N",
+      "D": "Chọn thẻ File  Chọn New Chọn Blank Presentation Nhấn Creat"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 68,
+    "doc_num": 56,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Trong khi trình chiếu, muốn chuyển đến Slide liền trước, người dùng lựa chọn các cách nào sau đây?",
+    "options": {
+      "A": "Nhấn ENTER",
+      "B": "Nhấn chuột trái",
+      "C": "Nhấn Home",
+      "D": "Nhấn PageUp"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 69,
+    "doc_num": 57,
+    "module": "MODULE 05: SỬ DỤNG TRÌNH CHIẾU CƠ BẢN",
+    "question": "Trong khi trình chiếu, muốn chuyển đến Slide kế tiếp, ta thực hiện :",
+    "options": {
+      "A": "Nhấn Pagedown",
+      "B": "Nhấn chuột trái",
+      "C": "Nhấn Home",
+      "D": "Nhấn PageUp"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 70,
+    "doc_num": 1,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Mạng Internet ra đời vào năm nào?",
+    "options": {
+      "A": "1965",
+      "B": "1969",
+      "C": "1978",
+      "D": "1984"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 71,
+    "doc_num": 2,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Dịch vụ Internet được chính thức cung cấp tại Việt Nam vào năm nào?",
+    "options": {
+      "A": "1986",
+      "B": "1990",
+      "C": "1997",
+      "D": "2000"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 72,
+    "doc_num": 3,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Arpanet là gì?",
+    "options": {
+      "A": "Tiền thân của Internet",
+      "B": "Một chuẩn mạng cục bộ (LAN)",
+      "C": "Một chuẩn mạng diện rộng (MAN)",
+      "D": "Mô hình phân tầng"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 73,
+    "doc_num": 18,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Mục đích chính của việc đưa ra tên miền?",
+    "options": {
+      "A": "Dễ nhớ",
+      "B": "Tên miền đẹp hơn địa chỉ IP",
+      "C": "Thiếu địa chỉ IP",
+      "D": "Tên miền dễ xử lý bởi máy tính hơn"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 74,
+    "doc_num": 20,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Internet Explorer là gì?",
+    "options": {
+      "A": "Một chuẩn mạng cục bộ",
+      "B": "Trình duyệt web dùng để hiển thị các trang web trên Internet",
+      "C": "Bộ giao thức",
+      "D": "Thiết bị kết nối các mạng"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 75,
+    "doc_num": 26,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Giao thức duyệt Web an toàn là?",
+    "options": {
+      "A": "HTTP",
+      "B": "DNS",
+      "C": "DHCP",
+      "D": "HTTPs"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 76,
+    "doc_num": 36,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "..... là một phần mềm dùng để hiện thị nội dung của trang Web tại phía người dùng.",
+    "options": {
+      "A": "Giao thức (Protocol)",
+      "B": "Công cụ tìm kiếm (Search Engine)",
+      "C": "Trình duyệt (Browser)",
+      "D": "Máy chủ (Server)"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 77,
+    "doc_num": 47,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Chỉ ra điều mà bạn mong muốn khi lựa chọn một trình duyệt Web?",
+    "options": {
+      "A": "Bảo mật, tốc độ và hỗ trợ site map",
+      "B": "Đơn giản, tiết kiệm và bảo mật",
+      "C": "Đơn giản, tốc độ và bảo mật",
+      "D": "Tốc độ, hỗ trợ tìm kiếm và bảo mật"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 78,
+    "doc_num": 49,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Diễn đàn là nơi mọi người có thể làm gì?",
+    "options": {
+      "A": "Thảo luận theo các chủ đề",
+      "B": "Gửi và nhận tin nhắn tức thì",
+      "C": "Tạo nhật ký cá nhân",
+      "D": "Tạo phòng chat riêng"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 79,
+    "doc_num": 55,
+    "module": "MODULE 06: SỬ DỤNG INTERNET CƠ BẢN",
+    "question": "Trong Outlook, ý nghĩa của biểu tượng “Kẹp giấy” xuất hiện bên cạnh các thư mà bạn nhận được là gì?",
+    "options": {
+      "A": "Có tệp tin đính kèm",
+      "B": "Bắt buộc phải trả lời ngay lập tức",
+      "C": "Cẩn thận, có virus đính kèm",
+      "D": "Thư có thông tin quan trọng"
+    },
+    "answer": "A",
+    "explanation": ""
+  }
+]
