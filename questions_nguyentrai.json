@@ -1,0 +1,953 @@
+[
+  {
+    "id": 1,
+    "doc_num": 57,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi các bác sĩ muốn hội chẩn cho một người bệnh ở xa thì họ cần sử dụng dịch vụ nào:",
+    "options": {
+      "A": "Học trực tuyến",
+      "B": "Đào tạo trực tuyến",
+      "C": "Đào tạo từ xa",
+      "D": "Hội nghị trực tuyến"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 2,
+    "doc_num": 58,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Để thanh toán tiền qua mạng, người dùng sẽ sử dụng dịch vụ Internet nào:",
+    "options": {
+      "A": "e-banking",
+      "B": "e-government",
+      "C": "e-learning",
+      "D": "teleconference"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "doc_num": 59,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thiết bị nào không cần thiết trong hội nghị trực tuyến",
+    "options": {
+      "A": "Loa",
+      "B": "Micro",
+      "C": "Máy quay video",
+      "D": "Lò vi sóng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 4,
+    "doc_num": 60,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trang nào sau đây là trang tin điện tử:",
+    "options": {
+      "A": "Tờ báo Tuổi trẻ",
+      "B": "Báo điện tử, Trang tin điện tử cá nhân",
+      "C": "Trang tin điện tử nội bộ",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 5,
+    "doc_num": 61,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi một người cần gửi thư điện tử cho một người, người ta thì cần thông tin gì:",
+    "options": {
+      "A": "Địa chỉ nhà",
+      "B": "Số điện thoại",
+      "C": "Địa chỉ Email",
+      "D": "Địa chỉ Website"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 6,
+    "doc_num": 62,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trong một địa chỉ Email, kí tự nào là kí tự phải có:",
+    "options": {
+      "A": "=",
+      "B": ":",
+      "C": "!",
+      "D": "@"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 7,
+    "doc_num": 63,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Những ứng dụng nào là ứng dụng có thể nói chuyện qua phương thức Internet (VoiIP - Voice over IP)",
+    "options": {
+      "A": "www",
+      "B": "Email",
+      "C": "e-banking",
+      "D": "Skype"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 8,
+    "doc_num": 64,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Dịch vụ tin nhắn SMS là viết tắt của từ nào:",
+    "options": {
+      "A": "sort message services",
+      "B": "sort messenger share",
+      "C": "sort messenger shop",
+      "D": "sort messenger site"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 9,
+    "doc_num": 65,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Dịch vụ IM là viết tắt của từ gì:",
+    "options": {
+      "A": "Instagram Inten messenger",
+      "B": "Informasion Inten messenger",
+      "C": "Illustration messenger",
+      "D": "Instant messaging"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "doc_num": 66,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Những mạng nào sau đây không phải là mạng xã hội:",
+    "options": {
+      "A": "facebook",
+      "B": "zingme",
+      "C": "Intranet",
+      "D": "Twitter"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "doc_num": 67,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Những trang nào sau đây không phải là trang báo điện tử:",
+    "options": {
+      "A": "www.vietnamnet.vn",
+      "B": "www.vnexpres.net",
+      "C": "www.tuoitre.vn",
+      "D": "www.google.com"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "doc_num": 68,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều nào không sứng khi nói về điều kiện làm việc của nghề Tin học văn phòng:",
+    "options": {
+      "A": "Làm việc trong nhà",
+      "B": "Ảnh hưởng thị lực",
+      "C": "Ảnh hưởng cột sống",
+      "D": "Tiếp xúc với độc hại"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "doc_num": 69,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Bệnh nào là bệnh liên quan đến việc sử dụng máy tính nhiều:",
+    "options": {
+      "A": "Bệnh ho gà",
+      "B": "Bệnh đau cột sống",
+      "C": "Cận thị",
+      "D": "Bệnh đau bao tử"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "doc_num": 70,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Chọn mức độ ánh sáng ở màn hình máy tính và môi trường xung quanh cân bằng là giúp cho điều gì:",
+    "options": {
+      "A": "Đỡ buồn ngủ",
+      "B": "Đỡ mỏi mắt",
+      "C": "Đỡ đau lưng",
+      "D": "Đỡ khát nước"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "doc_num": 71,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây không phải là lợi ích của tái chế hộp mực in:",
+    "options": {
+      "A": "Tiết kiệm tiền",
+      "B": "Bảo vệ môi trường",
+      "C": "Giảm rác thải",
+      "D": "Tiết kiệm nước"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "doc_num": 72,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây không phải là nguy cơ ô nhiễm môi trường của Pin máy tính phế thải:",
+    "options": {
+      "A": "Ô nhiễm chì",
+      "B": "Ô nhiễm thủy ngân",
+      "C": "Ô nhiễm kẽm",
+      "D": "Ô nhiễm phóng xạ"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "doc_num": 73,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi lựa chọn máy tính ở chế độ tự động tắt màn hình sau 20 giây Màn hình máy tính tự động tắt khi:",
+    "options": {
+      "A": "Không đụng tới máy tính trong 20 giây",
+      "B": "Không sử dụng máy in trong 20 giây",
+      "C": "Không sử dụng Internet trong 20 giây",
+      "D": "Xuất ra máy in sau 20 giây"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "doc_num": 74,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Với thiết lập nào của Control panel để giúp cài đặt chế độ tiết kiệm năng lượng:",
+    "options": {
+      "A": "Display",
+      "B": "System and Security",
+      "C": "Devices and Printers",
+      "D": "Power options"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "doc_num": 75,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Lựa chọn nào sau đây tiết kiệm năng lượng cho máy tính:",
+    "options": {
+      "A": "Không chạy các ứng dụng đồ họa trên máy tính.",
+      "B": "Đặt máy tính ở chế độ ngủ",
+      "C": "Tự động tắt màn hình, tự động tắt máy",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "doc_num": 76,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi giao dịch trực tuyến nên làm gì để bảo vệ an toàn thông tin:",
+    "options": {
+      "A": "Cảnh giác với thư giả mạo",
+      "B": "Cảnh giác với người lạ, cảnh giác khi thao tác trên máy tính của người lạ",
+      "C": "Không sử dụng USB",
+      "D": "A và B là đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "doc_num": 77,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi truy cập vào một ứng dụng mạng hay internet điều gì sau đây là không thể được:",
+    "options": {
+      "A": "Hai Username có cùng một Password",
+      "B": "Một Username có hai Password",
+      "C": "Một Username có một Password",
+      "D": "Một Username không có Password"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "doc_num": 78,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Mật khẩu nào sau đây không phải là mật khẩu tốt:",
+    "options": {
+      "A": "a921680b",
+      "B": "123c2518",
+      "C": "12345678",
+      "D": "abc123DE"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "doc_num": 79,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Tại sao việc thay đổi mật khẩu thường xuyên có ích trong việc đảm bảo an toàn thông tin:",
+    "options": {
+      "A": "Để dễ nhớ",
+      "B": "Để khó bị phát hiện",
+      "C": "Để hệ thống hoạt động nhanh",
+      "D": "Để dễ bị phát hiện"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "doc_num": 80,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trong giao dịch trực tuyến nếu để lộ hồ sơ cá nhân, người ta có thể bị gì:",
+    "options": {
+      "A": "Bị ốm",
+      "B": "Bị mất tiền",
+      "C": "Bị mất máy tính",
+      "D": "Bị hư máy tính"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "doc_num": 81,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Để giúp cho bảo vệ dữ liệu với trường hợp ổ đĩa cứng trong máy tính bị hỏng, người ta nên làm điều gì:",
+    "options": {
+      "A": "Thường xuyên sao lưu dữ liệu",
+      "B": "Thường xuyên thay đổi mật khẩu máy tính",
+      "C": "Thường xuyên cảnh giác thư giả mạo",
+      "D": "Thường xuyên tắt máy tính khi rời nơi làm việc"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 26,
+    "doc_num": 82,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Việc sử dụng tường lửa (firewall) giúp mạng máy tính của doanh nghiệp điều gì:",
+    "options": {
+      "A": "Ngăn chặn việc mất điện",
+      "B": "Ngăn chặn việc mất thời gian",
+      "C": "Ngăn chặn việc tấn công mạng",
+      "D": "Chống trộm cắp máy tính"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 27,
+    "doc_num": 83,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Virus có thể lây lan qua:",
+    "options": {
+      "A": "Đường dây điện",
+      "B": "Môi trường mạng",
+      "C": "Ổ cứng di động và USB",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 28,
+    "doc_num": 84,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì mà tất cả các Virus đều có thể thực hiện:",
+    "options": {
+      "A": "Lây nhiễm vào BOOT RECORD",
+      "B": "Phá huỷ CMOS",
+      "C": "Xóa các tập tin chương trình trên đĩa cứng",
+      "D": "Tự nhân bản"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 29,
+    "doc_num": 85,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "B-Virus là gì:",
+    "options": {
+      "A": "Là một loại virus tin học chủ yếu lây lan vào ổ đĩa B:",
+      "B": "Là một loại virus tin học chủ yếu lây lan vào các bộ trữ điện",
+      "C": "Là loại viurs tin học chủ yếu lây lan vào các mẫu tin khởi động (Boot record)",
+      "D": "Là loại virus tin học chủ yếu lây lan vào các tệp của Microsoft Word và Microsoft Excel"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 30,
+    "doc_num": 86,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Virus tin học là gì:",
+    "options": {
+      "A": "Là loại Virus tự phát sinh, phá hoại phần cứng của máy tính.",
+      "B": "Là một chương trình máy tính do con người tạo ra, có khả năng phá hoại đối với các sản phẩm tin học.",
+      "C": "Là một chương trình máy tính do con người tạo ra, có khả năng tự nhân bản",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 31,
+    "doc_num": 87,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Macro Virus là gì:",
+    "options": {
+      "A": "Là loại Virus chủ yếu lây lan vào mẫu tin khởi động (Boot record)",
+      "B": "Là một loại Virus chủ yếu lây lan vào tập tin âm thanh",
+      "C": "Là loại Virus chủ yếu lây lan vào các tập tin của Microsoft Word và Microsoft Excel",
+      "D": "Là loại Virus chủ yếu lây lan vào các tập tin hình ảnh"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 32,
+    "doc_num": 88,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Theo anh/chị, điều gì mà tất cả các virus đều cố thực hiện:",
+    "options": {
+      "A": "Lây nhiễm vào boot record",
+      "B": "Tự nhân bản",
+      "C": "Xóa các tệp chương trình trên đĩa cứng",
+      "D": "Phá hủy CMOS"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 33,
+    "doc_num": 89,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Cách nhận diện một phần mềm có bản quyền:",
+    "options": {
+      "A": "Chỉ cần sản phẩm có số serial",
+      "B": "Mã ID sản phẩm, đăng ký sản phẩm",
+      "C": "Giấy phép sử dụng phần mềm",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 34,
+    "doc_num": 90,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thuật ngữ bản quyền/quyền tác giả trong tiếng anh là gì:",
+    "options": {
+      "A": "copyright",
+      "B": "copyword",
+      "C": "winword",
+      "D": "firewall"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 35,
+    "doc_num": 91,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Luật sở hữu trí tuệ tại Việt Nam có hiệu lực từ năm nào:",
+    "options": {
+      "A": "2000",
+      "B": "2004",
+      "C": "2006",
+      "D": "2008"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 36,
+    "doc_num": 92,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây đối với một phần mềm mã nguồn mở là sai:",
+    "options": {
+      "A": "Mọi người không thể copy mã nguồn",
+      "B": "Mọi người đều có thể copy được mã nguồn",
+      "C": "Mọi người có thể phân phối lại phần mềm",
+      "D": "Mọi người đều có thể cải tiến phần mềm"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 37,
+    "doc_num": 93,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây đối với phần mềm shareware là đúng:",
+    "options": {
+      "A": "Người dùng phải trả tiền sau một thời gian",
+      "B": "Người dùng không phải trả tiền khi sử dụng",
+      "C": "Đây là phần mềm không có bản quyền",
+      "D": "Đây là phần mềm mã nguồn mở"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 38,
+    "doc_num": 94,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây là sai đối với phần mềm freeware:",
+    "options": {
+      "A": "Người dùng không phải trả tiền khi sử dụng",
+      "B": "Người dùng không bị hạn chế thời gian sử dụng",
+      "C": "Phần mềm không có bản quyền",
+      "D": "Phần mềm có bản quyền"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 39,
+    "doc_num": 95,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thuật ngữ Cơ sở dữ liệu trong tiếng anh là gì:",
+    "options": {
+      "A": "Database",
+      "B": "Datawork",
+      "C": "Datatable",
+      "D": "Datalist"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 40,
+    "doc_num": 96,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Luật an toàn thông tin mạng của Việt Nam có hiệu lực từ năm nào:",
+    "options": {
+      "A": "2014",
+      "B": "2015",
+      "C": "2016",
+      "D": "2017"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 41,
+    "doc_num": 97,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trong luật An toàn an ninh thông tin mạng của Việt Nam có bao nhiêu cấp độ an toàn hệ thống thông tin:",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 42,
+    "doc_num": 98,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trong luật An toàn an ninh thông tin mạng những hành vi nào là không bị nghiêm cấm:",
+    "options": {
+      "A": "Phát tán thư rác, phần mềm độc hại",
+      "B": "Ngăn chặn truyền tải thông tin trên mạng",
+      "C": "Tấn công chiếm quyền điều khiển và phá hoại hệ thống thông tin",
+      "D": "Đăng ảnh lên trang tin cá nhân trên mạng xã hội"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 43,
+    "doc_num": 99,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Các đơn vị đo lường khả năng lưu trữ thông tin là:",
+    "options": {
+      "A": "Byte, Kbyte, MB, GB",
+      "B": "Bit, Byte, KG, MB,GB",
+      "C": "Boolean, Byte, MB",
+      "D": "Đĩa cứng, ổ nhớ"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 44,
+    "doc_num": 100,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Máy vi tính là gì:",
+    "options": {
+      "A": "Những thiệt bị dùng để truyền tin",
+      "B": "Là hệ thống thiết bị dùng để tính toán, kiểm soát các hoạt động một cách tự động mà có thể biểu diễn dưới dạng số hay quy luật lôgic",
+      "C": "Là phương tiện lưu trữ thông tin",
+      "D": "Là thiết bị nghe nhìn"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 45,
+    "doc_num": 101,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Số 10B thuộc hệ đếm",
+    "options": {
+      "A": "Nhị phân",
+      "B": "Thập lục phân",
+      "C": "Bát phân",
+      "D": "Thập bát phân"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 46,
+    "doc_num": 102,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Hệ đếm cơ số b dùng:",
+    "options": {
+      "A": "b chữ số",
+      "B": "b+1 chữ s",
+      "C": "b-1 chữ số",
+      "D": "Dùng các ký tự số từ 0 đến 9"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 47,
+    "doc_num": 103,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Giá trị 121 ở hệ thập phân khi chuyển sang hệ nhị phân sẽ là:",
+    "options": {
+      "A": "121",
+      "B": "111010",
+      "C": "1111001",
+      "D": "1000011"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 48,
+    "doc_num": 104,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Một dạng thông tin có thể có 14 trạng thái. Để tổ chức lưu trữ cho dạng thông tin này ta cần:",
+    "options": {
+      "A": "3 bit.",
+      "B": "4 bit.",
+      "C": "5 bit.",
+      "D": "6 bit."
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 49,
+    "doc_num": 105,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Phát biểu nào sau đây là sai:",
+    "options": {
+      "A": "Hệ nhị phân có 2 chữ số cơ bản là 0 và 1",
+      "B": "Hệ thập lục phân có 16 chữ số cơ bản là: 0,1,2,3,4,5,6,7,8,9 A,B,C,D,E,F.",
+      "C": "Hệ thập phân có 10 chữ số cơ bản là: 0,1,2,3,4,5,6,7,8,9,10.",
+      "D": "Hệ bát phân gồm có 0,1,2,3,4,5,6,7."
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 50,
+    "doc_num": 106,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Máy tính để bàn và máy tính xách tay(laptop) khác nhau cơ bản về:",
+    "options": {
+      "A": "Tính năng sử dụng",
+      "B": "Tốc độ xử lý",
+      "C": "Công nghệ sử dụng",
+      "D": "Giá cả"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 51,
+    "doc_num": 107,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thành phần nào sau đây không thuộc bộ xử lý trung tâm của máy tính (CPU)",
+    "options": {
+      "A": "Khối tính toán số học/logic (ALU- Arthmatic and Logic Unit).",
+      "B": "Khối điều khiển (CU - Control Unit).",
+      "C": "Bộ nhớ trong.",
+      "D": "Thanh ghi."
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 52,
+    "doc_num": 108,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thiết bị nào trong các thiết bị sau là thiết bị đầu ra:",
+    "options": {
+      "A": "Bàn phím",
+      "B": "Con chuột",
+      "C": "Máy in",
+      "D": "Máy Scan"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 53,
+    "doc_num": 109,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Các phần mềm: MS.Word, MS.Excel, MS.Access, MS.Powerponit, MS.Internet Explorer thuộc nhóm phần mềm:",
+    "options": {
+      "A": "Phần mềm hệ điều hành",
+      "B": "Phần mềm hệ thống",
+      "C": "Phần mềm cơ sở dữ liệu",
+      "D": "Phần mềm ứng dụng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 54,
+    "doc_num": 110,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Đơn vị lưu trữ thông tin là:",
+    "options": {
+      "A": "Byte.",
+      "B": "Bit.",
+      "C": "Hz.",
+      "D": "Ký tự."
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 55,
+    "doc_num": 111,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Để ghi được đĩa CD máy tính cần:",
+    "options": {
+      "A": "Có ổ đọc đĩa CD",
+      "B": "Không cần có ổ đĩa đọc/ghi CD",
+      "C": "Cần kết nối Internet.",
+      "D": "Có cần có ổ đĩa đọc/ghi CD"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 56,
+    "doc_num": 112,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Con số 1,44 MB dùng để biểu thị",
+    "options": {
+      "A": "Tốc độ xử lý của máy tính",
+      "B": "Tốc độ đường truyền trong máy tính",
+      "C": "Dung lượng bộ nhớ nào đó"
+    },
+    "answer": "C",
+    "explanation": "Lưu ý: Trang 28 bị thiếu trong file PDF gốc (thiếu phương án D và dòng đáp án in sẵn). 1,44 MB là dung lượng lưu trữ của đĩa mềm."
+  },
+  {
+    "id": 57,
+    "doc_num": 1,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, Driver có nghĩa là gì:",
+    "options": {
+      "A": "Chương trình dạy lái xe ô tô",
+      "B": "Chương trình hướng dẫn sử dụng Windows",
+      "C": "Chương trình giúp chạy các phần mềm trên Windows",
+      "D": "Chương trình giúp Windows điều khiển các thiết bị ngoại vi"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 58,
+    "doc_num": 2,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, bàn phím ảo là:",
+    "options": {
+      "A": "On-Screen Keyboard",
+      "B": "PC Keyboard",
+      "C": "Laptop Keyboard",
+      "D": "Wireless Keyboard"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 59,
+    "doc_num": 3,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, để kiểm tra các thiết bị đã cài Driver hay chưa, người ta sử dụng công cụ:",
+    "options": {
+      "A": "Registry Editor",
+      "B": "Device Manager",
+      "C": "System Information",
+      "D": "My Computer"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 60,
+    "doc_num": 4,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, người ta có thể format ổ đĩa chứa hệ điều hành không:",
+    "options": {
+      "A": "Có thể, đơn giản là các tập tin sẽ bị xóa đi",
+      "B": "Không thể nếu đang sử dụng hệ điều hành được đặt trên ổ đĩa đó",
+      "C": "Có thể nhưng sau đó sẽ mất hệ điều hành",
+      "D": "Không thể vì bất kì ổ đĩa nào cũng không format được"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 61,
+    "doc_num": 5,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, người ta có thể chạy cùng lúc:",
+    "options": {
+      "A": "Chỉ 1 ứng dụng",
+      "B": "Hai ứng dụng khác nhau",
+      "C": "Tối đa 15 ứng dụng",
+      "D": "Nhiều ứng dụng khác nhau"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 62,
+    "doc_num": 6,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, ký tự phân cách số thập phân là:",
+    "options": {
+      "A": "Dấu chấm “.”",
+      "B": "Dấu phẩy “,”",
+      "C": "Dấu chấm phẩy “;”",
+      "D": "Tuỳ thuộc vào ký tự do người dùng quy định trong Control Panel"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 63,
+    "doc_num": 7,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, để thiết đặt lại hệ thống, người ta chọn chức năng:",
+    "options": {
+      "A": "Control Windows",
+      "B": "Control Panel",
+      "C": "Control System",
+      "D": "Control Desktop"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 64,
+    "doc_num": 8,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, thuật ngữ Shortcut có ý nghĩa gì:",
+    "options": {
+      "A": "Tạo đường tắt để truy cập nhanh",
+      "B": "Xóa một đối tượng được chọn tại màn hình nền",
+      "C": "Đóng các cửa sổ đang mở",
+      "D": "Mở các cửa sổ đang đóng"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 65,
+    "doc_num": 9,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, mặc định để thêm người dùng mới, người ta thực hiện:",
+    "options": {
+      "A": "Vào Control Panel->User Accounts and Family Safety->User Accounts->Manage another Accounts rồi chọn Create a new account",
+      "B": "Vào Control Panel->User Accounts->Manage another Accounts rồi chọn Add a New User",
+      "C": "Vào Control Panel->Manage another Accounts rồi chọn Add a New User",
+      "D": "Vào Control Panel->User Accounts->rồi chọn Add a New User"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 66,
+    "doc_num": 10,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, muốn cài đặt máy in, người ta thực hiện:",
+    "options": {
+      "A": "File -> Printer and Faxes, rồi chọn mục Add a printer",
+      "B": "Window -> Printer and Faxes, rồi chọn mục Add a printer",
+      "C": "Start -> Printer and Faxes, rồi chọn mục Add a printer",
+      "D": "Tools -> Printer and Faxes, rồi chọn mục Add a printer"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 67,
+    "doc_num": 11,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, người ta sử dụng tổ hợp phím nào để kích hoạt menu Start:",
+    "options": {
+      "A": "Ctrl + X",
+      "B": "Ctrl + Esc",
+      "C": "Alt + F4",
+      "D": "Ctrl + Z"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 68,
+    "doc_num": 12,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, để kiểm tra dung lượng ổ đĩa người ta thực hiện thao tác gì:",
+    "options": {
+      "A": "Trong hệ điều hành Microsoft Windows không thể kiểm tra được",
+      "B": "Nhấp đúp vào icon Computer - Nhấp phím phải chuột vào tên ổ đĩa cần kiểm tra - Chọn Properties",
+      "C": "Nhấp đúp vào icon của phần mềm Microsoft Word",
+      "D": "Nhấp đúp vào icon của phần mềm Microsoft Excel"
+    },
+    "answer": "B",
+    "explanation": ""
+  }
+]

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>Ôn Thi Trắc Nghiệm Tin Học ĐHKS - 79 Câu Hỏi Chuẩn</title>
-  <meta name="description" content="Trang web ôn thi trắc nghiệm Tin học cơ bản ĐHKS với 79 câu hỏi phân loại theo 6 Module chuẩn, tương thích hoàn hảo cho cả máy tính và điện thoại di động." />
+  <title>Ôn Thi Trắc Nghiệm Tin Học - ĐHKS & Nguyễn Trãi</title>
+  <meta name="description" content="Trang web ôn thi trắc nghiệm Tin học cơ bản với 2 bộ đề độc lập: Tin học ĐHKS (79 câu, 6 Module) và Tài liệu ôn Nguyễn Trãi (68 câu, IU1 & IU2)." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
@@ -293,6 +293,101 @@
     .icon-btn svg {
       width: 17px;
       height: 17px;
+    }
+
+    /* =========================================================
+       INDEPENDENT TEST LIST SWITCHER
+       ========================================================= */
+    .test-switcher-bar {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .test-card-btn {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      background: var(--bg-surface);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1.5px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      color: var(--text-secondary);
+      cursor: pointer;
+      text-align: left;
+      transition: var(--transition-smooth);
+      box-shadow: var(--shadow-card);
+      min-width: 0;
+    }
+    .test-card-btn:hover {
+      background: var(--bg-surface-elevated);
+      border-color: var(--border-focus);
+      color: var(--text-primary);
+    }
+    .test-card-btn.active {
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.22), rgba(6, 182, 212, 0.18));
+      border-color: var(--accent-cyan);
+      color: var(--text-primary);
+      box-shadow: 0 6px 20px var(--accent-primary-glow);
+    }
+    .test-card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface-glass);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+    .test-card-btn.active .test-card-icon {
+      background: linear-gradient(135deg, var(--accent-primary), var(--accent-cyan));
+      border-color: transparent;
+      box-shadow: 0 4px 12px var(--accent-primary-glow);
+    }
+    .test-card-info {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .test-card-title {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .test-card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+      flex-wrap: wrap;
+    }
+    .test-progress-pill {
+      padding: 2px 8px;
+      border-radius: var(--radius-full);
+      background: var(--bg-surface-glass);
+      border: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+    }
+    .test-card-btn.active .test-progress-pill {
+      background: rgba(6, 182, 212, 0.16);
+      border-color: rgba(6, 182, 212, 0.4);
     }
 
     /* =========================================================
@@ -1176,6 +1271,23 @@
         display: none; /* Shortcuts modal button hidden on phones */
       }
 
+      .test-switcher-bar {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .test-card-btn {
+        padding: 10px 12px;
+        border-radius: var(--radius-md);
+      }
+      .test-card-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 1.05rem;
+      }
+      .test-card-title {
+        font-size: 0.88rem;
+      }
+
       .control-panel {
         padding: 12px 14px;
         border-radius: var(--radius-md);
@@ -1348,8 +1460,8 @@
           </svg>
         </div>
         <div class="brand-text">
-          <h1>ÔN TẬP TIN HỌC ĐHKS</h1>
-          <p>Tài liệu trắc nghiệm chuẩn 6 Module &bull; 79 Câu hỏi</p>
+          <h1 id="brand-title">ÔN TẬP TIN HỌC ĐHKS</h1>
+          <p id="brand-subtitle">Tài liệu trắc nghiệm chuẩn 6 Module &bull; 79 Câu hỏi</p>
         </div>
       </div>
 
@@ -1412,6 +1524,33 @@
     </header>
 
     <!-- =========================================================
+         INDEPENDENT TEST LIST SWITCHER
+         ========================================================= -->
+    <section class="test-switcher-bar" aria-label="Danh sách bộ đề thi độc lập">
+      <button class="test-card-btn active" id="test-btn-dhks" data-test-id="dhks" onclick="switchTest('dhks')">
+        <div class="test-card-icon">📘</div>
+        <div class="test-card-info">
+          <div class="test-card-title">Bộ đề 1: Tin học ĐHKS</div>
+          <div class="test-card-meta">
+            <span>79 câu &bull; 6 Module</span>
+            <span class="test-progress-pill" id="test-progress-dhks">0/79</span>
+          </div>
+        </div>
+      </button>
+
+      <button class="test-card-btn" id="test-btn-nguyentrai" data-test-id="nguyentrai" onclick="switchTest('nguyentrai')">
+        <div class="test-card-icon">📗</div>
+        <div class="test-card-info">
+          <div class="test-card-title">Bộ đề 2: Tài liệu ôn Nguyễn Trãi</div>
+          <div class="test-card-meta">
+            <span>68 câu &bull; Mô đun IU1 &amp; IU2</span>
+            <span class="test-progress-pill" id="test-progress-nguyentrai">0/68</span>
+          </div>
+        </div>
+      </button>
+    </section>
+
+    <!-- =========================================================
          CONTROL PANEL & FILTERS
          ========================================================= -->
     <section class="control-panel">
@@ -1470,30 +1609,7 @@
 
       <!-- Module Chips Filter Carousel -->
       <div class="module-scroll-wrapper" id="module-filters">
-        <button class="module-chip active" onclick="filterByModule('ALL')">
-          Tất cả <span class="badge" id="badge-all">79</span>
-        </button>
-        <button class="module-chip" onclick="filterByModule('MODULE 01')">
-          M1: Hiểu biết CNTT <span class="badge">20</span>
-        </button>
-        <button class="module-chip" onclick="filterByModule('MODULE 02')">
-          M2: Máy tính <span class="badge">10</span>
-        </button>
-        <button class="module-chip" onclick="filterByModule('MODULE 03')">
-          M3: Word <span class="badge">14</span>
-        </button>
-        <button class="module-chip" onclick="filterByModule('MODULE 04')">
-          M4: Excel <span class="badge">12</span>
-        </button>
-        <button class="module-chip" onclick="filterByModule('MODULE 05')">
-          M5: PowerPoint <span class="badge">13</span>
-        </button>
-        <button class="module-chip" onclick="filterByModule('MODULE 06')">
-          M6: Internet <span class="badge">10</span>
-        </button>
-        <button class="module-chip" onclick="filterByModule('BOOKMARKED')">
-          ⭐ Đã lưu <span class="badge" id="badge-bookmarked">0</span>
-        </button>
+        <!-- Populated dynamically per selected test -->
       </div>
 
       <!-- Live Statistics & Progress Track -->
@@ -1703,7 +1819,7 @@
 
       <!-- Performance by Module -->
       <h3 style="font-family: var(--font-display); font-size: 0.95rem; margin-bottom: 10px; color: var(--text-primary);">
-        Chi tiết kết quả theo 6 Module:
+        Chi tiết kết quả theo từng phần:
       </h3>
       <div class="module-breakdown-list" id="modal-module-stats">
         <!-- Injected via JS -->
@@ -1777,7 +1893,7 @@
        ========================================================= -->
   <script>
     /* Full 79 questions parsed from Tai_lieu_on_tap_DHKS.docx */
-    const RAW_QUESTIONS = [
+    const RAW_QUESTIONS_DHKS = [
   {
     "id": 1,
     "doc_num": 10,
@@ -2886,6 +3002,995 @@
   }
 ];
 
+    /* Full 68 questions parsed from tài liệu ôn nguyễn trãi.pdf */
+    const RAW_QUESTIONS_NGUYENTRAI = [
+  {
+    "id": 1,
+    "doc_num": 57,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi các bác sĩ muốn hội chẩn cho một người bệnh ở xa thì họ cần sử dụng dịch vụ nào:",
+    "options": {
+      "A": "Học trực tuyến",
+      "B": "Đào tạo trực tuyến",
+      "C": "Đào tạo từ xa",
+      "D": "Hội nghị trực tuyến"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 2,
+    "doc_num": 58,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Để thanh toán tiền qua mạng, người dùng sẽ sử dụng dịch vụ Internet nào:",
+    "options": {
+      "A": "e-banking",
+      "B": "e-government",
+      "C": "e-learning",
+      "D": "teleconference"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 3,
+    "doc_num": 59,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thiết bị nào không cần thiết trong hội nghị trực tuyến",
+    "options": {
+      "A": "Loa",
+      "B": "Micro",
+      "C": "Máy quay video",
+      "D": "Lò vi sóng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 4,
+    "doc_num": 60,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trang nào sau đây là trang tin điện tử:",
+    "options": {
+      "A": "Tờ báo Tuổi trẻ",
+      "B": "Báo điện tử, Trang tin điện tử cá nhân",
+      "C": "Trang tin điện tử nội bộ",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 5,
+    "doc_num": 61,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi một người cần gửi thư điện tử cho một người, người ta thì cần thông tin gì:",
+    "options": {
+      "A": "Địa chỉ nhà",
+      "B": "Số điện thoại",
+      "C": "Địa chỉ Email",
+      "D": "Địa chỉ Website"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 6,
+    "doc_num": 62,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trong một địa chỉ Email, kí tự nào là kí tự phải có:",
+    "options": {
+      "A": "=",
+      "B": ":",
+      "C": "!",
+      "D": "@"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 7,
+    "doc_num": 63,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Những ứng dụng nào là ứng dụng có thể nói chuyện qua phương thức Internet (VoiIP - Voice over IP)",
+    "options": {
+      "A": "www",
+      "B": "Email",
+      "C": "e-banking",
+      "D": "Skype"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 8,
+    "doc_num": 64,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Dịch vụ tin nhắn SMS là viết tắt của từ nào:",
+    "options": {
+      "A": "sort message services",
+      "B": "sort messenger share",
+      "C": "sort messenger shop",
+      "D": "sort messenger site"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 9,
+    "doc_num": 65,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Dịch vụ IM là viết tắt của từ gì:",
+    "options": {
+      "A": "Instagram Inten messenger",
+      "B": "Informasion Inten messenger",
+      "C": "Illustration messenger",
+      "D": "Instant messaging"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 10,
+    "doc_num": 66,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Những mạng nào sau đây không phải là mạng xã hội:",
+    "options": {
+      "A": "facebook",
+      "B": "zingme",
+      "C": "Intranet",
+      "D": "Twitter"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 11,
+    "doc_num": 67,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Những trang nào sau đây không phải là trang báo điện tử:",
+    "options": {
+      "A": "www.vietnamnet.vn",
+      "B": "www.vnexpres.net",
+      "C": "www.tuoitre.vn",
+      "D": "www.google.com"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 12,
+    "doc_num": 68,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều nào không sứng khi nói về điều kiện làm việc của nghề Tin học văn phòng:",
+    "options": {
+      "A": "Làm việc trong nhà",
+      "B": "Ảnh hưởng thị lực",
+      "C": "Ảnh hưởng cột sống",
+      "D": "Tiếp xúc với độc hại"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 13,
+    "doc_num": 69,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Bệnh nào là bệnh liên quan đến việc sử dụng máy tính nhiều:",
+    "options": {
+      "A": "Bệnh ho gà",
+      "B": "Bệnh đau cột sống",
+      "C": "Cận thị",
+      "D": "Bệnh đau bao tử"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 14,
+    "doc_num": 70,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Chọn mức độ ánh sáng ở màn hình máy tính và môi trường xung quanh cân bằng là giúp cho điều gì:",
+    "options": {
+      "A": "Đỡ buồn ngủ",
+      "B": "Đỡ mỏi mắt",
+      "C": "Đỡ đau lưng",
+      "D": "Đỡ khát nước"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 15,
+    "doc_num": 71,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây không phải là lợi ích của tái chế hộp mực in:",
+    "options": {
+      "A": "Tiết kiệm tiền",
+      "B": "Bảo vệ môi trường",
+      "C": "Giảm rác thải",
+      "D": "Tiết kiệm nước"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 16,
+    "doc_num": 72,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây không phải là nguy cơ ô nhiễm môi trường của Pin máy tính phế thải:",
+    "options": {
+      "A": "Ô nhiễm chì",
+      "B": "Ô nhiễm thủy ngân",
+      "C": "Ô nhiễm kẽm",
+      "D": "Ô nhiễm phóng xạ"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 17,
+    "doc_num": 73,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi lựa chọn máy tính ở chế độ tự động tắt màn hình sau 20 giây Màn hình máy tính tự động tắt khi:",
+    "options": {
+      "A": "Không đụng tới máy tính trong 20 giây",
+      "B": "Không sử dụng máy in trong 20 giây",
+      "C": "Không sử dụng Internet trong 20 giây",
+      "D": "Xuất ra máy in sau 20 giây"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 18,
+    "doc_num": 74,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Với thiết lập nào của Control panel để giúp cài đặt chế độ tiết kiệm năng lượng:",
+    "options": {
+      "A": "Display",
+      "B": "System and Security",
+      "C": "Devices and Printers",
+      "D": "Power options"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 19,
+    "doc_num": 75,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Lựa chọn nào sau đây tiết kiệm năng lượng cho máy tính:",
+    "options": {
+      "A": "Không chạy các ứng dụng đồ họa trên máy tính.",
+      "B": "Đặt máy tính ở chế độ ngủ",
+      "C": "Tự động tắt màn hình, tự động tắt máy",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 20,
+    "doc_num": 76,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi giao dịch trực tuyến nên làm gì để bảo vệ an toàn thông tin:",
+    "options": {
+      "A": "Cảnh giác với thư giả mạo",
+      "B": "Cảnh giác với người lạ, cảnh giác khi thao tác trên máy tính của người lạ",
+      "C": "Không sử dụng USB",
+      "D": "A và B là đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 21,
+    "doc_num": 77,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Khi truy cập vào một ứng dụng mạng hay internet điều gì sau đây là không thể được:",
+    "options": {
+      "A": "Hai Username có cùng một Password",
+      "B": "Một Username có hai Password",
+      "C": "Một Username có một Password",
+      "D": "Một Username không có Password"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 22,
+    "doc_num": 78,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Mật khẩu nào sau đây không phải là mật khẩu tốt:",
+    "options": {
+      "A": "a921680b",
+      "B": "123c2518",
+      "C": "12345678",
+      "D": "abc123DE"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 23,
+    "doc_num": 79,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Tại sao việc thay đổi mật khẩu thường xuyên có ích trong việc đảm bảo an toàn thông tin:",
+    "options": {
+      "A": "Để dễ nhớ",
+      "B": "Để khó bị phát hiện",
+      "C": "Để hệ thống hoạt động nhanh",
+      "D": "Để dễ bị phát hiện"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 24,
+    "doc_num": 80,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trong giao dịch trực tuyến nếu để lộ hồ sơ cá nhân, người ta có thể bị gì:",
+    "options": {
+      "A": "Bị ốm",
+      "B": "Bị mất tiền",
+      "C": "Bị mất máy tính",
+      "D": "Bị hư máy tính"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 25,
+    "doc_num": 81,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Để giúp cho bảo vệ dữ liệu với trường hợp ổ đĩa cứng trong máy tính bị hỏng, người ta nên làm điều gì:",
+    "options": {
+      "A": "Thường xuyên sao lưu dữ liệu",
+      "B": "Thường xuyên thay đổi mật khẩu máy tính",
+      "C": "Thường xuyên cảnh giác thư giả mạo",
+      "D": "Thường xuyên tắt máy tính khi rời nơi làm việc"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 26,
+    "doc_num": 82,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Việc sử dụng tường lửa (firewall) giúp mạng máy tính của doanh nghiệp điều gì:",
+    "options": {
+      "A": "Ngăn chặn việc mất điện",
+      "B": "Ngăn chặn việc mất thời gian",
+      "C": "Ngăn chặn việc tấn công mạng",
+      "D": "Chống trộm cắp máy tính"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 27,
+    "doc_num": 83,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Virus có thể lây lan qua:",
+    "options": {
+      "A": "Đường dây điện",
+      "B": "Môi trường mạng",
+      "C": "Ổ cứng di động và USB",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 28,
+    "doc_num": 84,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì mà tất cả các Virus đều có thể thực hiện:",
+    "options": {
+      "A": "Lây nhiễm vào BOOT RECORD",
+      "B": "Phá huỷ CMOS",
+      "C": "Xóa các tập tin chương trình trên đĩa cứng",
+      "D": "Tự nhân bản"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 29,
+    "doc_num": 85,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "B-Virus là gì:",
+    "options": {
+      "A": "Là một loại virus tin học chủ yếu lây lan vào ổ đĩa B:",
+      "B": "Là một loại virus tin học chủ yếu lây lan vào các bộ trữ điện",
+      "C": "Là loại viurs tin học chủ yếu lây lan vào các mẫu tin khởi động (Boot record)",
+      "D": "Là loại virus tin học chủ yếu lây lan vào các tệp của Microsoft Word và Microsoft Excel"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 30,
+    "doc_num": 86,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Virus tin học là gì:",
+    "options": {
+      "A": "Là loại Virus tự phát sinh, phá hoại phần cứng của máy tính.",
+      "B": "Là một chương trình máy tính do con người tạo ra, có khả năng phá hoại đối với các sản phẩm tin học.",
+      "C": "Là một chương trình máy tính do con người tạo ra, có khả năng tự nhân bản",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 31,
+    "doc_num": 87,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Macro Virus là gì:",
+    "options": {
+      "A": "Là loại Virus chủ yếu lây lan vào mẫu tin khởi động (Boot record)",
+      "B": "Là một loại Virus chủ yếu lây lan vào tập tin âm thanh",
+      "C": "Là loại Virus chủ yếu lây lan vào các tập tin của Microsoft Word và Microsoft Excel",
+      "D": "Là loại Virus chủ yếu lây lan vào các tập tin hình ảnh"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 32,
+    "doc_num": 88,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Theo anh/chị, điều gì mà tất cả các virus đều cố thực hiện:",
+    "options": {
+      "A": "Lây nhiễm vào boot record",
+      "B": "Tự nhân bản",
+      "C": "Xóa các tệp chương trình trên đĩa cứng",
+      "D": "Phá hủy CMOS"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 33,
+    "doc_num": 89,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Cách nhận diện một phần mềm có bản quyền:",
+    "options": {
+      "A": "Chỉ cần sản phẩm có số serial",
+      "B": "Mã ID sản phẩm, đăng ký sản phẩm",
+      "C": "Giấy phép sử dụng phần mềm",
+      "D": "B và C đúng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 34,
+    "doc_num": 90,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thuật ngữ bản quyền/quyền tác giả trong tiếng anh là gì:",
+    "options": {
+      "A": "copyright",
+      "B": "copyword",
+      "C": "winword",
+      "D": "firewall"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 35,
+    "doc_num": 91,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Luật sở hữu trí tuệ tại Việt Nam có hiệu lực từ năm nào:",
+    "options": {
+      "A": "2000",
+      "B": "2004",
+      "C": "2006",
+      "D": "2008"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 36,
+    "doc_num": 92,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây đối với một phần mềm mã nguồn mở là sai:",
+    "options": {
+      "A": "Mọi người không thể copy mã nguồn",
+      "B": "Mọi người đều có thể copy được mã nguồn",
+      "C": "Mọi người có thể phân phối lại phần mềm",
+      "D": "Mọi người đều có thể cải tiến phần mềm"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 37,
+    "doc_num": 93,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây đối với phần mềm shareware là đúng:",
+    "options": {
+      "A": "Người dùng phải trả tiền sau một thời gian",
+      "B": "Người dùng không phải trả tiền khi sử dụng",
+      "C": "Đây là phần mềm không có bản quyền",
+      "D": "Đây là phần mềm mã nguồn mở"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 38,
+    "doc_num": 94,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Điều gì sau đây là sai đối với phần mềm freeware:",
+    "options": {
+      "A": "Người dùng không phải trả tiền khi sử dụng",
+      "B": "Người dùng không bị hạn chế thời gian sử dụng",
+      "C": "Phần mềm không có bản quyền",
+      "D": "Phần mềm có bản quyền"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 39,
+    "doc_num": 95,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thuật ngữ Cơ sở dữ liệu trong tiếng anh là gì:",
+    "options": {
+      "A": "Database",
+      "B": "Datawork",
+      "C": "Datatable",
+      "D": "Datalist"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 40,
+    "doc_num": 96,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Luật an toàn thông tin mạng của Việt Nam có hiệu lực từ năm nào:",
+    "options": {
+      "A": "2014",
+      "B": "2015",
+      "C": "2016",
+      "D": "2017"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 41,
+    "doc_num": 97,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trong luật An toàn an ninh thông tin mạng của Việt Nam có bao nhiêu cấp độ an toàn hệ thống thông tin:",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 42,
+    "doc_num": 98,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Trong luật An toàn an ninh thông tin mạng những hành vi nào là không bị nghiêm cấm:",
+    "options": {
+      "A": "Phát tán thư rác, phần mềm độc hại",
+      "B": "Ngăn chặn truyền tải thông tin trên mạng",
+      "C": "Tấn công chiếm quyền điều khiển và phá hoại hệ thống thông tin",
+      "D": "Đăng ảnh lên trang tin cá nhân trên mạng xã hội"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 43,
+    "doc_num": 99,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Các đơn vị đo lường khả năng lưu trữ thông tin là:",
+    "options": {
+      "A": "Byte, Kbyte, MB, GB",
+      "B": "Bit, Byte, KG, MB,GB",
+      "C": "Boolean, Byte, MB",
+      "D": "Đĩa cứng, ổ nhớ"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 44,
+    "doc_num": 100,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Máy vi tính là gì:",
+    "options": {
+      "A": "Những thiệt bị dùng để truyền tin",
+      "B": "Là hệ thống thiết bị dùng để tính toán, kiểm soát các hoạt động một cách tự động mà có thể biểu diễn dưới dạng số hay quy luật lôgic",
+      "C": "Là phương tiện lưu trữ thông tin",
+      "D": "Là thiết bị nghe nhìn"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 45,
+    "doc_num": 101,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Số 10B thuộc hệ đếm",
+    "options": {
+      "A": "Nhị phân",
+      "B": "Thập lục phân",
+      "C": "Bát phân",
+      "D": "Thập bát phân"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 46,
+    "doc_num": 102,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Hệ đếm cơ số b dùng:",
+    "options": {
+      "A": "b chữ số",
+      "B": "b+1 chữ s",
+      "C": "b-1 chữ số",
+      "D": "Dùng các ký tự số từ 0 đến 9"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 47,
+    "doc_num": 103,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Giá trị 121 ở hệ thập phân khi chuyển sang hệ nhị phân sẽ là:",
+    "options": {
+      "A": "121",
+      "B": "111010",
+      "C": "1111001",
+      "D": "1000011"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 48,
+    "doc_num": 104,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Một dạng thông tin có thể có 14 trạng thái. Để tổ chức lưu trữ cho dạng thông tin này ta cần:",
+    "options": {
+      "A": "3 bit.",
+      "B": "4 bit.",
+      "C": "5 bit.",
+      "D": "6 bit."
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 49,
+    "doc_num": 105,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Phát biểu nào sau đây là sai:",
+    "options": {
+      "A": "Hệ nhị phân có 2 chữ số cơ bản là 0 và 1",
+      "B": "Hệ thập lục phân có 16 chữ số cơ bản là: 0,1,2,3,4,5,6,7,8,9 A,B,C,D,E,F.",
+      "C": "Hệ thập phân có 10 chữ số cơ bản là: 0,1,2,3,4,5,6,7,8,9,10.",
+      "D": "Hệ bát phân gồm có 0,1,2,3,4,5,6,7."
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 50,
+    "doc_num": 106,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Máy tính để bàn và máy tính xách tay(laptop) khác nhau cơ bản về:",
+    "options": {
+      "A": "Tính năng sử dụng",
+      "B": "Tốc độ xử lý",
+      "C": "Công nghệ sử dụng",
+      "D": "Giá cả"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 51,
+    "doc_num": 107,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thành phần nào sau đây không thuộc bộ xử lý trung tâm của máy tính (CPU)",
+    "options": {
+      "A": "Khối tính toán số học/logic (ALU- Arthmatic and Logic Unit).",
+      "B": "Khối điều khiển (CU - Control Unit).",
+      "C": "Bộ nhớ trong.",
+      "D": "Thanh ghi."
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 52,
+    "doc_num": 108,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Thiết bị nào trong các thiết bị sau là thiết bị đầu ra:",
+    "options": {
+      "A": "Bàn phím",
+      "B": "Con chuột",
+      "C": "Máy in",
+      "D": "Máy Scan"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 53,
+    "doc_num": 109,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Các phần mềm: MS.Word, MS.Excel, MS.Access, MS.Powerponit, MS.Internet Explorer thuộc nhóm phần mềm:",
+    "options": {
+      "A": "Phần mềm hệ điều hành",
+      "B": "Phần mềm hệ thống",
+      "C": "Phần mềm cơ sở dữ liệu",
+      "D": "Phần mềm ứng dụng"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 54,
+    "doc_num": 110,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Đơn vị lưu trữ thông tin là:",
+    "options": {
+      "A": "Byte.",
+      "B": "Bit.",
+      "C": "Hz.",
+      "D": "Ký tự."
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 55,
+    "doc_num": 111,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Để ghi được đĩa CD máy tính cần:",
+    "options": {
+      "A": "Có ổ đọc đĩa CD",
+      "B": "Không cần có ổ đĩa đọc/ghi CD",
+      "C": "Cần kết nối Internet.",
+      "D": "Có cần có ổ đĩa đọc/ghi CD"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 56,
+    "doc_num": 112,
+    "module": "Mô đun 1: Hiểu biết về Công nghệ thông tin (IU1)",
+    "question": "Con số 1,44 MB dùng để biểu thị",
+    "options": {
+      "A": "Tốc độ xử lý của máy tính",
+      "B": "Tốc độ đường truyền trong máy tính",
+      "C": "Dung lượng bộ nhớ nào đó"
+    },
+    "answer": "C",
+    "explanation": "Lưu ý: Trang 28 bị thiếu trong file PDF gốc (thiếu phương án D và dòng đáp án in sẵn). 1,44 MB là dung lượng lưu trữ của đĩa mềm."
+  },
+  {
+    "id": 57,
+    "doc_num": 1,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, Driver có nghĩa là gì:",
+    "options": {
+      "A": "Chương trình dạy lái xe ô tô",
+      "B": "Chương trình hướng dẫn sử dụng Windows",
+      "C": "Chương trình giúp chạy các phần mềm trên Windows",
+      "D": "Chương trình giúp Windows điều khiển các thiết bị ngoại vi"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 58,
+    "doc_num": 2,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, bàn phím ảo là:",
+    "options": {
+      "A": "On-Screen Keyboard",
+      "B": "PC Keyboard",
+      "C": "Laptop Keyboard",
+      "D": "Wireless Keyboard"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 59,
+    "doc_num": 3,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, để kiểm tra các thiết bị đã cài Driver hay chưa, người ta sử dụng công cụ:",
+    "options": {
+      "A": "Registry Editor",
+      "B": "Device Manager",
+      "C": "System Information",
+      "D": "My Computer"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 60,
+    "doc_num": 4,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, người ta có thể format ổ đĩa chứa hệ điều hành không:",
+    "options": {
+      "A": "Có thể, đơn giản là các tập tin sẽ bị xóa đi",
+      "B": "Không thể nếu đang sử dụng hệ điều hành được đặt trên ổ đĩa đó",
+      "C": "Có thể nhưng sau đó sẽ mất hệ điều hành",
+      "D": "Không thể vì bất kì ổ đĩa nào cũng không format được"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 61,
+    "doc_num": 5,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, người ta có thể chạy cùng lúc:",
+    "options": {
+      "A": "Chỉ 1 ứng dụng",
+      "B": "Hai ứng dụng khác nhau",
+      "C": "Tối đa 15 ứng dụng",
+      "D": "Nhiều ứng dụng khác nhau"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 62,
+    "doc_num": 6,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, ký tự phân cách số thập phân là:",
+    "options": {
+      "A": "Dấu chấm “.”",
+      "B": "Dấu phẩy “,”",
+      "C": "Dấu chấm phẩy “;”",
+      "D": "Tuỳ thuộc vào ký tự do người dùng quy định trong Control Panel"
+    },
+    "answer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 63,
+    "doc_num": 7,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, để thiết đặt lại hệ thống, người ta chọn chức năng:",
+    "options": {
+      "A": "Control Windows",
+      "B": "Control Panel",
+      "C": "Control System",
+      "D": "Control Desktop"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 64,
+    "doc_num": 8,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, thuật ngữ Shortcut có ý nghĩa gì:",
+    "options": {
+      "A": "Tạo đường tắt để truy cập nhanh",
+      "B": "Xóa một đối tượng được chọn tại màn hình nền",
+      "C": "Đóng các cửa sổ đang mở",
+      "D": "Mở các cửa sổ đang đóng"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 65,
+    "doc_num": 9,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, mặc định để thêm người dùng mới, người ta thực hiện:",
+    "options": {
+      "A": "Vào Control Panel->User Accounts and Family Safety->User Accounts->Manage another Accounts rồi chọn Create a new account",
+      "B": "Vào Control Panel->User Accounts->Manage another Accounts rồi chọn Add a New User",
+      "C": "Vào Control Panel->Manage another Accounts rồi chọn Add a New User",
+      "D": "Vào Control Panel->User Accounts->rồi chọn Add a New User"
+    },
+    "answer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 66,
+    "doc_num": 10,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, muốn cài đặt máy in, người ta thực hiện:",
+    "options": {
+      "A": "File -> Printer and Faxes, rồi chọn mục Add a printer",
+      "B": "Window -> Printer and Faxes, rồi chọn mục Add a printer",
+      "C": "Start -> Printer and Faxes, rồi chọn mục Add a printer",
+      "D": "Tools -> Printer and Faxes, rồi chọn mục Add a printer"
+    },
+    "answer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 67,
+    "doc_num": 11,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, người ta sử dụng tổ hợp phím nào để kích hoạt menu Start:",
+    "options": {
+      "A": "Ctrl + X",
+      "B": "Ctrl + Esc",
+      "C": "Alt + F4",
+      "D": "Ctrl + Z"
+    },
+    "answer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 68,
+    "doc_num": 12,
+    "module": "Mô đun 2: Sử dụng máy tính cơ bản (IU2)",
+    "question": "Trong hệ điều hành Microsoft Windows, để kiểm tra dung lượng ổ đĩa người ta thực hiện thao tác gì:",
+    "options": {
+      "A": "Trong hệ điều hành Microsoft Windows không thể kiểm tra được",
+      "B": "Nhấp đúp vào icon Computer - Nhấp phím phải chuột vào tên ổ đĩa cần kiểm tra - Chọn Properties",
+      "C": "Nhấp đúp vào icon của phần mềm Microsoft Word",
+      "D": "Nhấp đúp vào icon của phần mềm Microsoft Excel"
+    },
+    "answer": "B",
+    "explanation": ""
+  }
+];
+
+    /* Independent Test Banks Registry */
+    const TEST_BANKS = {
+      dhks: {
+        id: 'dhks',
+        title: 'ÔN TẬP TIN HỌC ĐHKS',
+        shortName: 'Bộ đề 1: Tin học ĐHKS',
+        subtitle: 'Tài liệu trắc nghiệm chuẩn 6 Module • 79 Câu hỏi',
+        durationSeconds: 45 * 60,
+        bookmarkStorageKey: 'quiz_bookmarks_dhks',
+        questions: RAW_QUESTIONS_DHKS,
+        modules: [
+          { key: 'MODULE 01', label: 'M1: Hiểu biết CNTT' },
+          { key: 'MODULE 02', label: 'M2: Máy tính' },
+          { key: 'MODULE 03', label: 'M3: Word' },
+          { key: 'MODULE 04', label: 'M4: Excel' },
+          { key: 'MODULE 05', label: 'M5: PowerPoint' },
+          { key: 'MODULE 06', label: 'M6: Internet' }
+        ]
+      },
+      nguyentrai: {
+        id: 'nguyentrai',
+        title: 'TÀI LIỆU ÔN NGUYỄN TRÃI',
+        shortName: 'Bộ đề 2: Tài liệu ôn Nguyễn Trãi',
+        subtitle: 'Ngân hàng câu hỏi Mô đun IU1 & IU2 • 68 Câu hỏi',
+        durationSeconds: 45 * 60,
+        bookmarkStorageKey: 'quiz_bookmarks_nguyentrai',
+        questions: RAW_QUESTIONS_NGUYENTRAI,
+        modules: [
+          { key: 'IU1', label: 'IU1: Hiểu biết CNTT' },
+          { key: 'IU2', label: 'IU2: Máy tính cơ bản' }
+        ]
+      }
+    };
+
     /* =========================================================
        AUDIO SYNTHESIZER (Web Audio API - No External Files)
        ========================================================= */
@@ -3071,31 +4176,66 @@
     }
 
     /* =========================================================
-       APP STATE MANAGEMENT
+       INDEPENDENT TEST SESSIONS & APP STATE MANAGEMENT
        ========================================================= */
-    const state = {
-      allQuestions: [...RAW_QUESTIONS],
-      activeQuestions: [...RAW_QUESTIONS],
-      currentIndex: 0,
-      mode: 'practice',
+    function loadBookmarksForTest(bank) {
+      let raw = localStorage.getItem(bank.bookmarkStorageKey);
+      if (raw === null && bank.id === 'dhks') {
+        raw = localStorage.getItem('quiz_bookmarks');
+        if (raw !== null) {
+          localStorage.setItem(bank.bookmarkStorageKey, raw);
+        }
+      }
+      try {
+        const parsed = JSON.parse(raw || '[]');
+        return new Set(Array.isArray(parsed) ? parsed : []);
+      } catch {
+        return new Set();
+      }
+    }
+
+    function createSession(bank) {
+      return {
+        testId: bank.id,
+        allQuestions: [...bank.questions],
+        activeQuestions: [...bank.questions],
+        currentIndex: 0,
+        mode: 'practice',
+        currentModule: 'ALL',
+        gridFilter: 'ALL',
+        userAnswers: {},
+        bookmarked: loadBookmarksForTest(bank),
+        streak: 0,
+        examTimeRemaining: bank.durationSeconds,
+        examSubmitted: false
+      };
+    }
+
+    const appState = {
+      activeTestId: 'dhks',
       viewMode: 'single',
-      currentModule: 'ALL',
-      userAnswers: {},
-      bookmarked: new Set(JSON.parse(localStorage.getItem('quiz_bookmarks') || '[]')),
-      streak: 0,
-      examTimeRemaining: 45 * 60,
       examTimerInterval: null,
-      examSubmitted: false,
-      isMobileDrawerOpen: false
+      isMobileDrawerOpen: false,
+      sessions: {
+        dhks: createSession(TEST_BANKS.dhks),
+        nguyentrai: createSession(TEST_BANKS.nguyentrai)
+      }
     };
+
+    function getCurrentBank() {
+      return TEST_BANKS[appState.activeTestId];
+    }
+
+    function getCurrentSession() {
+      return appState.sessions[appState.activeTestId];
+    }
 
     /* =========================================================
        INITIALIZATION
        ========================================================= */
     document.addEventListener('DOMContentLoaded', () => {
       loadPreferences();
-      renderActiveQuestions();
-      updateStats();
+      syncTestUI();
       setupKeyboardShortcuts();
       setupTouchSwipeGestures();
 
@@ -3119,7 +4259,113 @@
       document.documentElement.setAttribute('data-theme', savedTheme);
       updateThemeButtonIcon(savedTheme);
 
+      const savedTest = localStorage.getItem('quiz_active_test');
+      if (savedTest && TEST_BANKS[savedTest]) {
+        appState.activeTestId = savedTest;
+      }
+    }
+
+    function switchTest(testId) {
+      if (!TEST_BANKS[testId] || appState.activeTestId === testId) return;
+      sound.playClick();
+      stopExamTimer();
+      closeMobileDrawer();
+
+      appState.activeTestId = testId;
+      localStorage.setItem('quiz_active_test', testId);
+
+      syncTestUI();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function syncTestUI() {
+      const bank = getCurrentBank();
+      const session = getCurrentSession();
+
+      // Update Test Switcher active state & progress badges
+      document.querySelectorAll('.test-card-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.testId === bank.id);
+      });
+      updateTestSwitcherBadges();
+
+      // Update Header Brand Title & Subtitle
+      document.getElementById('brand-title').textContent = bank.title;
+      document.getElementById('brand-subtitle').textContent = bank.subtitle;
+
+      // Sync Mode Tabs & Timer
+      document.getElementById('tab-practice').classList.toggle('active', session.mode === 'practice');
+      document.getElementById('tab-exam').classList.toggle('active', session.mode === 'exam');
+
+      const timerEl = document.getElementById('exam-timer');
+      const submitBtn = document.getElementById('btn-submit-exam');
+
+      if (session.mode === 'exam') {
+        timerEl.classList.add('active');
+        submitBtn.style.display = 'flex';
+        updateTimerDisplay();
+        if (!session.examSubmitted) {
+          startExamTimer();
+        }
+      } else {
+        timerEl.classList.remove('active');
+        submitBtn.style.display = 'none';
+        stopExamTimer();
+      }
+
+      // Sync Grid Filter dropdown
+      const gridSelect = document.getElementById('grid-filter-select');
+      if (gridSelect) {
+        gridSelect.value = session.gridFilter || 'ALL';
+      }
+
+      renderModuleFilters();
       updateBookmarkBadge();
+      updateStreakUI();
+      renderActiveQuestions();
+      updateStats();
+    }
+
+    function updateTestSwitcherBadges() {
+      Object.keys(TEST_BANKS).forEach(id => {
+        const bank = TEST_BANKS[id];
+        const session = appState.sessions[id];
+        const answeredCount = session.allQuestions.filter(q => session.userAnswers[q.id] !== undefined).length;
+        const pill = document.getElementById(`test-progress-${id}`);
+        if (pill) {
+          pill.textContent = `${answeredCount}/${bank.questions.length}`;
+        }
+      });
+    }
+
+    function renderModuleFilters() {
+      const bank = getCurrentBank();
+      const session = getCurrentSession();
+      const container = document.getElementById('module-filters');
+      if (!container) return;
+
+      let html = `
+        <button class="module-chip ${session.currentModule === 'ALL' ? 'active' : ''}" data-module="ALL" onclick="filterByModule('ALL')">
+          Tất cả <span class="badge" id="badge-all">${bank.questions.length}</span>
+        </button>
+      `;
+
+      bank.modules.forEach(mod => {
+        const count = bank.questions.filter(q => q.module.toUpperCase().includes(mod.key.toUpperCase())).length;
+        const isActive = session.currentModule === mod.key ? 'active' : '';
+        html += `
+          <button class="module-chip ${isActive}" data-module="${mod.key}" onclick="filterByModule('${mod.key}')">
+            ${escapeHtml(mod.label)} <span class="badge">${count}</span>
+          </button>
+        `;
+      });
+
+      html += `
+        <button class="module-chip ${session.currentModule === 'BOOKMARKED' ? 'active' : ''}" data-module="BOOKMARKED" onclick="filterByModule('BOOKMARKED')">
+          ⭐ Đã lưu <span class="badge" id="badge-bookmarked">${session.bookmarked.size}</span>
+        </button>
+      `;
+
+      container.innerHTML = html;
     }
 
     /* =========================================================
@@ -3168,9 +4414,9 @@
     function toggleMobileDrawer() {
       const sidebar = document.getElementById('sidebar-matrix');
       const backdrop = document.getElementById('drawer-backdrop');
-      state.isMobileDrawerOpen = !state.isMobileDrawerOpen;
+      appState.isMobileDrawerOpen = !appState.isMobileDrawerOpen;
 
-      if (state.isMobileDrawerOpen) {
+      if (appState.isMobileDrawerOpen) {
         sidebar.classList.add('open-drawer');
         backdrop.classList.add('active');
         document.body.style.overflow = 'hidden';
@@ -3182,7 +4428,7 @@
     }
 
     function closeMobileDrawer() {
-      if (state.isMobileDrawerOpen) {
+      if (appState.isMobileDrawerOpen) {
         toggleMobileDrawer();
       }
     }
@@ -3191,46 +4437,60 @@
        RENDER & DISPLAY LOGIC
        ========================================================= */
     function renderActiveQuestions() {
-      if (state.activeQuestions.length === 0) {
+      const session = getCurrentSession();
+
+      if (session.activeQuestions.length === 0) {
+        document.getElementById('q-badge').textContent = 'Câu 0 / 0';
+        document.getElementById('q-module-tag').textContent = getCurrentBank().shortName;
         document.getElementById('q-title').textContent = 'Không tìm thấy câu hỏi nào phù hợp với bộ lọc hiện tại.';
         document.getElementById('options-container').innerHTML = '';
         document.getElementById('feedback-banner').style.display = 'none';
+        renderMatrixGrid();
+        if (appState.viewMode === 'list') {
+          renderListView();
+        }
+        const mobileBtnText = document.getElementById('mobile-grid-btn-text');
+        if (mobileBtnText) {
+          mobileBtnText.textContent = 'Bản đồ (0/0)';
+        }
         return;
       }
 
-      if (state.currentIndex >= state.activeQuestions.length) {
-        state.currentIndex = 0;
+      if (session.currentIndex >= session.activeQuestions.length) {
+        session.currentIndex = 0;
       }
 
       renderSingleCard();
       renderMatrixGrid();
-      if (state.viewMode === 'list') {
+      if (appState.viewMode === 'list') {
         renderListView();
       }
 
       // Update mobile bottom bar indicators
       const mobileBtnText = document.getElementById('mobile-grid-btn-text');
       if (mobileBtnText) {
-        mobileBtnText.textContent = `Bản đồ (${state.currentIndex + 1}/${state.activeQuestions.length})`;
+        mobileBtnText.textContent = `Bản đồ (${session.currentIndex + 1}/${session.activeQuestions.length})`;
       }
     }
 
     function renderSingleCard() {
-      const q = state.activeQuestions[state.currentIndex];
+      const session = getCurrentSession();
+      const q = session.activeQuestions[session.currentIndex];
       if (!q) return;
 
-      document.getElementById('q-badge').textContent = `Câu ${state.currentIndex + 1} / ${state.activeQuestions.length}`;
-      document.getElementById('q-module-tag').textContent = q.module;
+      document.getElementById('q-badge').textContent = `Câu ${session.currentIndex + 1} / ${session.activeQuestions.length}`;
+      const docTag = q.doc_num !== undefined && q.doc_num !== null ? ` • Câu gốc #${q.doc_num}` : '';
+      document.getElementById('q-module-tag').textContent = `${q.module}${docTag}`;
       document.getElementById('q-title').textContent = q.question;
 
-      const isBookmarked = state.bookmarked.has(q.id);
+      const isBookmarked = session.bookmarked.has(q.id);
       const btnBookmark = document.getElementById('btn-card-bookmark');
       btnBookmark.classList.toggle('bookmarked', isBookmarked);
 
       const optionsContainer = document.getElementById('options-container');
       optionsContainer.innerHTML = '';
 
-      const userAnswer = state.userAnswers[q.id];
+      const userAnswer = session.userAnswers[q.id];
       const isAnswered = userAnswer !== undefined;
 
       ['A', 'B', 'C', 'D'].forEach(optKey => {
@@ -3241,7 +4501,7 @@
         optBtn.setAttribute('data-option', optKey);
 
         let statusIconHTML = '';
-        if (state.mode === 'practice' && isAnswered) {
+        if (session.mode === 'practice' && isAnswered) {
           if (optKey === q.answer) {
             optBtn.classList.add('is-correct');
             statusIconHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>`;
@@ -3251,8 +4511,8 @@
           } else {
             optBtn.classList.add('disabled');
           }
-        } else if (state.mode === 'exam') {
-          if (state.examSubmitted) {
+        } else if (session.mode === 'exam') {
+          if (session.examSubmitted) {
             if (optKey === q.answer) {
               optBtn.classList.add('is-correct');
             } else if (optKey === userAnswer) {
@@ -3275,24 +4535,32 @@
       });
 
       const feedbackBanner = document.getElementById('feedback-banner');
-      if (state.mode === 'practice' && isAnswered) {
+      const showFeedback = (session.mode === 'practice' && isAnswered) || (session.mode === 'exam' && session.examSubmitted);
+      if (showFeedback) {
         const isCorrect = userAnswer === q.answer;
+        feedbackBanner.style.display = '';
         feedbackBanner.className = `feedback-banner ${isCorrect ? 'correct' : 'wrong'}`;
-        document.getElementById('feedback-icon').innerHTML = isCorrect 
+        document.getElementById('feedback-icon').innerHTML = isCorrect
           ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>`
           : `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>`;
-        
-        document.getElementById('feedback-message').innerHTML = isCorrect 
+
+        const mainMsg = isCorrect
           ? `Chính xác! Đáp án đúng là <strong>${q.answer}</strong>`
-          : `Bạn chọn <strong>${userAnswer}</strong>. Đáp án đúng: <strong>${q.answer}: ${escapeHtml(q.options[q.answer])}</strong>`;
+          : (userAnswer !== undefined
+              ? `Bạn chọn <strong>${userAnswer}</strong>. Đáp án đúng: <strong>${q.answer}: ${escapeHtml(q.options[q.answer])}</strong>`
+              : `Chưa trả lời. Đáp án đúng: <strong>${q.answer}: ${escapeHtml(q.options[q.answer])}</strong>`);
+        const noteHtml = q.explanation
+          ? `<div style="margin-top:4px; font-weight:500; font-size:0.82rem; opacity:0.9;">${escapeHtml(q.explanation)}</div>`
+          : '';
+        document.getElementById('feedback-message').innerHTML = mainMsg + noteHtml;
       } else {
         feedbackBanner.style.display = 'none';
       }
 
       // Update Desktop and Mobile Nav Buttons
-      const isFirst = state.currentIndex === 0;
-      const isLast = state.currentIndex === state.activeQuestions.length - 1;
-      
+      const isFirst = session.currentIndex === 0;
+      const isLast = session.currentIndex === session.activeQuestions.length - 1;
+
       document.getElementById('btn-prev').disabled = isFirst;
       document.getElementById('btn-next').disabled = isLast;
 
@@ -3303,31 +4571,32 @@
     }
 
     function renderMatrixGrid() {
+      const session = getCurrentSession();
       const grid = document.getElementById('question-matrix-grid');
       grid.innerHTML = '';
 
-      state.activeQuestions.forEach((q, idx) => {
+      session.activeQuestions.forEach((q, idx) => {
         const btn = document.createElement('button');
         btn.className = 'q-grid-btn';
         btn.textContent = idx + 1;
         btn.title = `Câu ${idx + 1}: ${q.question.substring(0, 40)}...`;
 
-        if (idx === state.currentIndex && state.viewMode === 'single') {
+        if (idx === session.currentIndex && appState.viewMode === 'single') {
           btn.classList.add('current');
         }
 
-        const ans = state.userAnswers[q.id];
-        if (state.mode === 'practice' && ans !== undefined) {
+        const ans = session.userAnswers[q.id];
+        if (session.mode === 'practice' && ans !== undefined) {
           btn.classList.add(ans === q.answer ? 'correct' : 'wrong');
-        } else if (state.mode === 'exam') {
-          if (state.examSubmitted) {
+        } else if (session.mode === 'exam') {
+          if (session.examSubmitted) {
             btn.classList.add(ans === q.answer ? 'correct' : (ans ? 'wrong' : ''));
           } else if (ans !== undefined) {
             btn.classList.add('answered-exam');
           }
         }
 
-        if (state.bookmarked.has(q.id)) {
+        if (session.bookmarked.has(q.id)) {
           btn.classList.add('bookmarked');
         }
 
@@ -3341,26 +4610,32 @@
     }
 
     function renderListView() {
+      const session = getCurrentSession();
       const listContainer = document.getElementById('list-view-container');
       listContainer.innerHTML = '';
 
-      state.activeQuestions.forEach((q, idx) => {
+      if (session.activeQuestions.length === 0) {
+        listContainer.innerHTML = '<article class="question-card"><p>Không tìm thấy câu hỏi nào phù hợp với bộ lọc hiện tại.</p></article>';
+        return;
+      }
+
+      session.activeQuestions.forEach((q, idx) => {
         const card = document.createElement('article');
         card.className = 'question-card';
         card.id = `q-card-list-${idx}`;
 
-        const userAnswer = state.userAnswers[q.id];
+        const userAnswer = session.userAnswers[q.id];
         const isAnswered = userAnswer !== undefined;
 
         let optionsHTML = '';
         ['A', 'B', 'C', 'D'].forEach(optKey => {
           if (!q.options[optKey]) return;
           let extraClass = '';
-          if (state.mode === 'practice' && isAnswered) {
+          if (session.mode === 'practice' && isAnswered) {
             if (optKey === q.answer) extraClass = 'is-correct';
             else if (optKey === userAnswer) extraClass = 'is-wrong';
-          } else if (state.mode === 'exam') {
-            if (state.examSubmitted) {
+          } else if (session.mode === 'exam') {
+            if (session.examSubmitted) {
               if (optKey === q.answer) extraClass = 'is-correct';
               else if (optKey === userAnswer) extraClass = 'is-wrong';
             } else if (optKey === userAnswer) {
@@ -3376,18 +4651,24 @@
           `;
         });
 
+        const docTag = q.doc_num !== undefined && q.doc_num !== null ? ` • Câu gốc #${q.doc_num}` : '';
+        const noteBlock = (q.explanation && ((session.mode === 'practice' && isAnswered) || (session.mode === 'exam' && session.examSubmitted)))
+          ? `<div style="font-size:0.82rem; color:var(--text-secondary); padding-top:4px;">${escapeHtml(q.explanation)}</div>`
+          : '';
+
         card.innerHTML = `
           <header class="card-header">
             <div class="q-meta">
               <span class="q-number-badge">Câu ${idx + 1}</span>
-              <span class="q-module-tag">${q.module}</span>
+              <span class="q-module-tag">${escapeHtml(q.module)}${docTag}</span>
             </div>
-            <button class="btn-bookmark ${state.bookmarked.has(q.id) ? 'bookmarked' : ''}" onclick="toggleBookmarkId(${q.id})">
+            <button class="btn-bookmark ${session.bookmarked.has(q.id) ? 'bookmarked' : ''}" onclick="toggleBookmarkId(${q.id})">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
             </button>
           </header>
-          <h3 class="q-title" style="font-size:1.05rem;">${q.question}</h3>
+          <h3 class="q-title" style="font-size:1.05rem;">${escapeHtml(q.question)}</h3>
           <div class="options-grid">${optionsHTML}</div>
+          ${noteBlock}
         `;
         listContainer.appendChild(card);
       });
@@ -3397,28 +4678,29 @@
        USER ACTIONS & INTERACTION LOGIC
        ========================================================= */
     function handleSelectOption(questionId, selectedKey) {
-      const q = state.allQuestions.find(item => item.id === questionId);
+      const session = getCurrentSession();
+      const q = session.allQuestions.find(item => item.id === questionId);
       if (!q) return;
 
-      if (state.mode === 'practice' && state.userAnswers[questionId] !== undefined) {
+      if (session.mode === 'practice' && session.userAnswers[questionId] !== undefined) {
         return;
       }
-      if (state.mode === 'exam' && state.examSubmitted) {
+      if (session.mode === 'exam' && session.examSubmitted) {
         return;
       }
 
-      state.userAnswers[questionId] = selectedKey;
+      session.userAnswers[questionId] = selectedKey;
 
-      if (state.mode === 'practice') {
+      if (session.mode === 'practice') {
         const isCorrect = selectedKey === q.answer;
         if (isCorrect) {
-          state.streak++;
+          session.streak++;
           sound.playCorrect();
-          if (state.streak >= 3) {
+          if (session.streak >= 3) {
             triggerConfetti();
           }
         } else {
-          state.streak = 0;
+          session.streak = 0;
           sound.playWrong();
         }
         updateStreakUI();
@@ -3427,31 +4709,35 @@
       }
 
       updateStats();
+      updateTestSwitcherBadges();
       renderActiveQuestions();
     }
 
     function goToPrevQuestion() {
-      if (state.currentIndex > 0) {
+      const session = getCurrentSession();
+      if (session.currentIndex > 0) {
         sound.playClick();
-        state.currentIndex--;
+        session.currentIndex--;
         renderActiveQuestions();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }
 
     function goToNextQuestion() {
-      if (state.currentIndex < state.activeQuestions.length - 1) {
+      const session = getCurrentSession();
+      if (session.currentIndex < session.activeQuestions.length - 1) {
         sound.playClick();
-        state.currentIndex++;
+        session.currentIndex++;
         renderActiveQuestions();
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
     }
 
     function goToQuestion(index) {
-      if (index >= 0 && index < state.activeQuestions.length) {
-        state.currentIndex = index;
-        if (state.viewMode === 'list') {
+      const session = getCurrentSession();
+      if (index >= 0 && index < session.activeQuestions.length) {
+        session.currentIndex = index;
+        if (appState.viewMode === 'list') {
           const el = document.getElementById(`q-card-list-${index}`);
           if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
         } else {
@@ -3462,33 +4748,41 @@
     }
 
     function toggleBookmarkCurrent() {
-      const q = state.activeQuestions[state.currentIndex];
+      const session = getCurrentSession();
+      const q = session.activeQuestions[session.currentIndex];
       if (!q) return;
       toggleBookmarkId(q.id);
     }
 
     function toggleBookmarkId(id) {
+      const bank = getCurrentBank();
+      const session = getCurrentSession();
       sound.playClick();
-      if (state.bookmarked.has(id)) {
-        state.bookmarked.delete(id);
+      if (session.bookmarked.has(id)) {
+        session.bookmarked.delete(id);
       } else {
-        state.bookmarked.add(id);
+        session.bookmarked.add(id);
       }
-      localStorage.setItem('quiz_bookmarks', JSON.stringify([...state.bookmarked]));
+      localStorage.setItem(bank.bookmarkStorageKey, JSON.stringify([...session.bookmarked]));
       updateBookmarkBadge();
+      if (session.currentModule === 'BOOKMARKED') {
+        applySessionFilters();
+      }
       renderActiveQuestions();
     }
 
     function updateBookmarkBadge() {
+      const session = getCurrentSession();
       const badge = document.getElementById('badge-bookmarked');
-      if (badge) badge.textContent = state.bookmarked.size;
+      if (badge) badge.textContent = session.bookmarked.size;
     }
 
     function updateStreakUI() {
+      const session = getCurrentSession();
       const badge = document.getElementById('streak-badge');
       const count = document.getElementById('streak-count');
-      count.textContent = state.streak;
-      if (state.streak >= 3) {
+      count.textContent = session.streak;
+      if (session.streak >= 3) {
         badge.classList.add('fire');
       } else {
         badge.classList.remove('fire');
@@ -3499,9 +4793,10 @@
        FILTER & MODE SWITCHING
        ========================================================= */
     function setMode(newMode) {
-      if (state.mode === newMode) return;
+      const session = getCurrentSession();
+      if (session.mode === newMode) return;
       sound.playClick();
-      state.mode = newMode;
+      session.mode = newMode;
 
       document.getElementById('tab-practice').classList.toggle('active', newMode === 'practice');
       document.getElementById('tab-exam').classList.toggle('active', newMode === 'exam');
@@ -3512,27 +4807,30 @@
       if (newMode === 'exam') {
         timerEl.classList.add('active');
         submitBtn.style.display = 'flex';
-        startExamTimer();
+        updateTimerDisplay();
+        if (!session.examSubmitted) {
+          startExamTimer();
+        }
       } else {
         timerEl.classList.remove('active');
         submitBtn.style.display = 'none';
         stopExamTimer();
       }
 
-      state.currentIndex = 0;
+      session.currentIndex = 0;
       renderActiveQuestions();
       updateStats();
     }
 
     function toggleViewMode() {
       sound.playClick();
-      state.viewMode = state.viewMode === 'single' ? 'list' : 'single';
-      
+      appState.viewMode = appState.viewMode === 'single' ? 'list' : 'single';
+
       const singleContainer = document.getElementById('single-view-container');
       const listContainer = document.getElementById('list-view-container');
       const text = document.getElementById('view-mode-text');
 
-      if (state.viewMode === 'list') {
+      if (appState.viewMode === 'list') {
         singleContainer.style.display = 'none';
         listContainer.classList.add('active');
         text.textContent = 'Từng câu';
@@ -3545,64 +4843,88 @@
       }
     }
 
-    function filterByModule(moduleKey) {
-      sound.playClick();
-      state.currentModule = moduleKey;
+    function applySessionFilters() {
+      const session = getCurrentSession();
+      let filtered = [...session.allQuestions];
 
-      const chips = document.querySelectorAll('.module-chip');
-      chips.forEach(chip => chip.classList.remove('active'));
-      event?.currentTarget?.classList.add('active');
-
-      if (moduleKey === 'ALL') {
-        state.activeQuestions = [...state.allQuestions];
-      } else if (moduleKey === 'BOOKMARKED') {
-        state.activeQuestions = state.allQuestions.filter(q => state.bookmarked.has(q.id));
-      } else {
-        state.activeQuestions = state.allQuestions.filter(q => q.module.toUpperCase().includes(moduleKey.toUpperCase()));
+      if (session.currentModule === 'BOOKMARKED') {
+        filtered = filtered.filter(q => session.bookmarked.has(q.id));
+      } else if (session.currentModule !== 'ALL') {
+        filtered = filtered.filter(q => q.module.toUpperCase().includes(session.currentModule.toUpperCase()));
       }
 
-      state.currentIndex = 0;
+      if (session.gridFilter === 'UNANSWERED') {
+        filtered = filtered.filter(q => session.userAnswers[q.id] === undefined);
+      } else if (session.gridFilter === 'ANSWERED') {
+        filtered = filtered.filter(q => session.userAnswers[q.id] !== undefined);
+      } else if (session.gridFilter === 'WRONG') {
+        filtered = filtered.filter(q => session.userAnswers[q.id] !== undefined && session.userAnswers[q.id] !== q.answer);
+      } else if (session.gridFilter === 'BOOKMARKED') {
+        filtered = filtered.filter(q => session.bookmarked.has(q.id));
+      }
+
+      session.activeQuestions = filtered;
+    }
+
+    function filterByModule(moduleKey) {
+      const session = getCurrentSession();
+      sound.playClick();
+      session.currentModule = moduleKey;
+
+      const chips = document.querySelectorAll('.module-chip');
+      chips.forEach(chip => chip.classList.toggle('active', chip.dataset.module === moduleKey));
+
+      applySessionFilters();
+      session.currentIndex = 0;
       renderActiveQuestions();
       updateStats();
     }
 
     function filterGridDisplay(type) {
+      const session = getCurrentSession();
       sound.playClick();
-      if (type === 'ALL') {
-        state.activeQuestions = [...state.allQuestions];
-      } else if (type === 'UNANSWERED') {
-        state.activeQuestions = state.allQuestions.filter(q => state.userAnswers[q.id] === undefined);
-      } else if (type === 'ANSWERED') {
-        state.activeQuestions = state.allQuestions.filter(q => state.userAnswers[q.id] !== undefined);
-      } else if (type === 'WRONG') {
-        state.activeQuestions = state.allQuestions.filter(q => state.userAnswers[q.id] !== undefined && state.userAnswers[q.id] !== q.answer);
-      } else if (type === 'BOOKMARKED') {
-        state.activeQuestions = state.allQuestions.filter(q => state.bookmarked.has(q.id));
-      }
-      state.currentIndex = 0;
+      session.gridFilter = type;
+      applySessionFilters();
+      session.currentIndex = 0;
       renderActiveQuestions();
+      updateStats();
     }
 
     function shuffleCurrentQuestions() {
+      const session = getCurrentSession();
       sound.playClick();
-      for (let i = state.activeQuestions.length - 1; i > 0; i--) {
+      for (let i = session.activeQuestions.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-        [state.activeQuestions[i], state.activeQuestions[j]] = [state.activeQuestions[j], state.activeQuestions[i]];
+        [session.activeQuestions[i], session.activeQuestions[j]] = [session.activeQuestions[j], session.activeQuestions[i]];
       }
-      state.currentIndex = 0;
+      session.currentIndex = 0;
       renderActiveQuestions();
     }
 
     function resetQuiz() {
-      if (confirm('Bạn có chắc muốn đặt lại bài thi và làm lại từ đầu?')) {
+      const bank = getCurrentBank();
+      const session = getCurrentSession();
+      if (confirm(`Bạn có chắc muốn đặt lại "${bank.shortName}" và làm lại từ đầu?`)) {
         sound.playClick();
-        state.userAnswers = {};
-        state.streak = 0;
-        state.currentIndex = 0;
-        state.examSubmitted = false;
-        state.examTimeRemaining = 45 * 60;
+        session.userAnswers = {};
+        session.streak = 0;
+        session.currentIndex = 0;
+        session.currentModule = 'ALL';
+        session.gridFilter = 'ALL';
+        session.activeQuestions = [...session.allQuestions];
+        session.examSubmitted = false;
+        session.examTimeRemaining = bank.durationSeconds;
+
+        const gridSelect = document.getElementById('grid-filter-select');
+        if (gridSelect) gridSelect.value = 'ALL';
+
+        if (session.mode === 'exam') {
+          startExamTimer();
+        }
+        renderModuleFilters();
         updateStreakUI();
         updateStats();
+        updateTestSwitcherBadges();
         renderActiveQuestions();
       }
     }
@@ -3612,9 +4934,14 @@
        ========================================================= */
     function startExamTimer() {
       stopExamTimer();
-      state.examTimerInterval = setInterval(() => {
-        if (state.examTimeRemaining > 0) {
-          state.examTimeRemaining--;
+      appState.examTimerInterval = setInterval(() => {
+        const session = getCurrentSession();
+        if (session.mode !== 'exam' || session.examSubmitted) {
+          stopExamTimer();
+          return;
+        }
+        if (session.examTimeRemaining > 0) {
+          session.examTimeRemaining--;
           updateTimerDisplay();
         } else {
           stopExamTimer();
@@ -3626,22 +4953,23 @@
     }
 
     function stopExamTimer() {
-      if (state.examTimerInterval) {
-        clearInterval(state.examTimerInterval);
-        state.examTimerInterval = null;
+      if (appState.examTimerInterval) {
+        clearInterval(appState.examTimerInterval);
+        appState.examTimerInterval = null;
       }
     }
 
     function updateTimerDisplay() {
-      const minutes = Math.floor(state.examTimeRemaining / 60);
-      const seconds = state.examTimeRemaining % 60;
+      const session = getCurrentSession();
+      const minutes = Math.floor(session.examTimeRemaining / 60);
+      const seconds = session.examTimeRemaining % 60;
       const formatted = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
-      
+
       const timerText = document.getElementById('timer-text');
       const timerEl = document.getElementById('exam-timer');
       timerText.textContent = formatted;
 
-      if (state.examTimeRemaining <= 5 * 60) {
+      if (session.examTimeRemaining <= 5 * 60) {
         timerEl.classList.add('warning');
       } else {
         timerEl.classList.remove('warning');
@@ -3649,8 +4977,9 @@
     }
 
     function confirmSubmitExam() {
-      const total = state.activeQuestions.length;
-      const answered = state.activeQuestions.filter(q => state.userAnswers[q.id] !== undefined).length;
+      const session = getCurrentSession();
+      const total = session.activeQuestions.length;
+      const answered = session.activeQuestions.filter(q => session.userAnswers[q.id] !== undefined).length;
       const unanswered = total - answered;
 
       let msg = `Bạn đã làm ${answered}/${total} câu.`;
@@ -3667,27 +4996,29 @@
     }
 
     function submitExam() {
+      const bank = getCurrentBank();
+      const session = getCurrentSession();
       stopExamTimer();
-      state.examSubmitted = true;
+      session.examSubmitted = true;
 
       let correctCount = 0;
       const moduleStats = {};
 
-      state.activeQuestions.forEach(q => {
+      session.activeQuestions.forEach(q => {
         const mod = q.module;
         if (!moduleStats[mod]) {
           moduleStats[mod] = { total: 0, correct: 0 };
         }
         moduleStats[mod].total++;
 
-        if (state.userAnswers[q.id] === q.answer) {
+        if (session.userAnswers[q.id] === q.answer) {
           correctCount++;
           moduleStats[mod].correct++;
         }
       });
 
-      const total = state.activeQuestions.length;
-      const percentage = Math.round((correctCount / total) * 100);
+      const total = session.activeQuestions.length;
+      const percentage = total > 0 ? Math.round((correctCount / total) * 100) : 0;
 
       if (percentage >= 70) {
         sound.playVictory();
@@ -3695,7 +5026,13 @@
       }
 
       document.getElementById('modal-score-number').textContent = `${correctCount}/${total}`;
-      
+
+      const elapsed = Math.max(0, bank.durationSeconds - session.examTimeRemaining);
+      const elapsedMin = Math.floor(elapsed / 60);
+      const elapsedSec = elapsed % 60;
+      document.getElementById('modal-score-detail').textContent =
+        `${bank.shortName} • Thời gian làm bài: ${elapsedMin} phút ${elapsedSec} giây`;
+
       let rating = 'Cần cố gắng thêm!';
       let color = 'var(--color-wrong)';
       if (percentage >= 90) {
@@ -3723,12 +5060,12 @@
       modContainer.innerHTML = '';
 
       Object.entries(moduleStats).forEach(([modName, stats]) => {
-        const modPct = Math.round((stats.correct / stats.total) * 100);
+        const modPct = stats.total > 0 ? Math.round((stats.correct / stats.total) * 100) : 0;
         const item = document.createElement('div');
         item.className = 'mod-stat-item';
         item.innerHTML = `
           <div class="mod-stat-header">
-            <span>${modName}</span>
+            <span>${escapeHtml(modName)}</span>
             <span><strong>${stats.correct}/${stats.total}</strong> (${modPct}%)</span>
           </div>
           <div class="mod-stat-bar">
@@ -3744,17 +5081,20 @@
     }
 
     function reviewWrongQuestionsOnly() {
+      const session = getCurrentSession();
       closeModal('modal-result');
-      const wrongList = state.allQuestions.filter(q => state.userAnswers[q.id] !== undefined && state.userAnswers[q.id] !== q.answer);
+      const wrongList = session.allQuestions.filter(q => session.userAnswers[q.id] !== undefined && session.userAnswers[q.id] !== q.answer);
       if (wrongList.length === 0) {
         alert('Chúc mừng! Bạn không làm sai câu nào.');
         return;
       }
-      state.activeQuestions = wrongList;
-      state.mode = 'practice';
+      session.activeQuestions = wrongList;
+      session.mode = 'practice';
+      session.currentIndex = 0;
       document.getElementById('tab-practice').classList.add('active');
       document.getElementById('tab-exam').classList.remove('active');
-      state.currentIndex = 0;
+      document.getElementById('exam-timer').classList.remove('active');
+      document.getElementById('btn-submit-exam').style.display = 'none';
       renderActiveQuestions();
       updateStats();
     }
@@ -3763,13 +5103,14 @@
        STATS & METRICS CALCULATION
        ========================================================= */
     function updateStats() {
-      const total = state.activeQuestions.length;
+      const session = getCurrentSession();
+      const total = session.activeQuestions.length;
       let answered = 0;
       let correct = 0;
       let wrong = 0;
 
-      state.activeQuestions.forEach(q => {
-        const userAns = state.userAnswers[q.id];
+      session.activeQuestions.forEach(q => {
+        const userAns = session.userAnswers[q.id];
         if (userAns !== undefined) {
           answered++;
           if (userAns === q.answer) correct++;
@@ -3796,13 +5137,14 @@
         if (['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
 
         const key = e.key.toUpperCase();
+        const session = getCurrentSession();
 
         if (['A', 'B', 'C', 'D'].includes(key)) {
-          const q = state.activeQuestions[state.currentIndex];
+          const q = session.activeQuestions[session.currentIndex];
           if (q) handleSelectOption(q.id, key);
         } else if (['1', '2', '3', '4'].includes(key)) {
           const mapping = { '1': 'A', '2': 'B', '3': 'C', '4': 'D' };
-          const q = state.activeQuestions[state.currentIndex];
+          const q = session.activeQuestions[session.currentIndex];
           if (q) handleSelectOption(q.id, mapping[key]);
         } else if (key === 'ARROWLEFT' || key === 'J') {
           goToPrevQuestion();
